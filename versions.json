@@ -1,0 +1,21 @@
+[
+  {
+    "version": "0.1.0",
+    "buildNumber": 1,
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "Cập nhật GMusic: Hệ thống cập nhật đa thiết bị & OTA tương tự GGame",
+    "releaseDate": "2026-12-05",
+    "releaseNotes": [
+      "1. Hệ thống cập nhật đa thiết bị & OTA tương tự GGame",
+      "2. Khắc phục đồng bộ playlist tài khoản YouTube Music (VD: playlist H! 777 bài)",
+      "3. Hoàn thiện 4 tính năng giao diện & đồng bộ ytm-rs"
+    ],
+    "apkFileName": "GMusic-v0.1.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v0.1.0/GMusic-v0.1.0.apk",
+    "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v0.1.0.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "73.8 MB",
+    "isLatest": true
+  }
+]
