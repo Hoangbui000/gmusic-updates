@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GMusic Update Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-dot">GM</div>
+        <div>
+          <div class="brand-name">GMusic</div>
+          <div class="brand-sub">Update Portal &amp; Release Archive</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <input id="search-input" class="search-input" type="search" placeholder="Tìm phiên bản / changelog...">
+        <a href="#install-guide" class="btn btn-ghost">Hướng dẫn</a>
+      </div>
+    </header>
+
+    <section class="hero-card" id="latest-card">
+      <div class="hero-badges">
+        <span class="pill pill-accent">PHIÊN BẢN MỚI NHẤT</span>
+        <span class="pill" id="latest-type">Release</span>
+        <span class="pill" id="latest-date">-</span>
+        <span class="pill" id="latest-size">-</span>
+      </div>
+      <h1 id="latest-title">GMusic v0.1.0</h1>
+      <p id="latest-desc" class="muted">Đang tải thông tin phiên bản...</p>
+      <ul id="latest-notes" class="notes-list"></ul>
+
+      <div class="cta-row">
+        <a id="open-app-btn" href="gmusic://update" class="btn btn-primary">
+          Mở GMusic &amp; Cập nhật OTA
+        </a>
+        <a id="download-apk-btn" href="download-latest" download="GMusic-latest.apk" class="btn btn-secondary">
+          Tải file APK trực tiếp
+        </a>
+        <a id="github-link-btn" href="#" target="_blank" class="btn btn-ghost hidden">
+          GitHub Release
+        </a>
+        <button id="copy-manifest-btn" class="btn btn-ghost" type="button">
+          Sao chép link OTA
+        </button>
+      </div>
+      <div id="portal-hint" class="hint-bar"></div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="section-head">
+        <h2>Lịch sử phát hành</h2>
+        <div class="filter-row">
+          <button class="filter-btn active" data-filter="all" type="button">Tất cả</button>
+          <button class="filter-btn" data-filter="major" type="button">Major</button>
+          <button class="filter-btn" data-filter="minor" type="button">Minor</button>
+          <button class="filter-btn" data-filter="patch" type="button">Patch</button>
+        </div>
+      </div>
+      <div id="versions-grid" class="versions-grid"></div>
+    </section>
+
+    <section class="guide-section" id="install-guide">
+      <h2>Hướng dẫn cập nhật trên điện thoại</h2>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <div class="step">1</div>
+          <div>
+            <h3>Cách nhanh: Tự động OTA trong App</h3>
+            <p>Bấm <strong>"Mở GMusic &amp; Cập nhật OTA"</strong> (hoặc dán link <code>versions.json</code> vào <em>Settings &rarr; App Updates</em>). App sẽ tự nhớ nguồn này, tải APK và bật trình cài đặt.</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <div class="step">2</div>
+          <div>
+            <h3>Hoặc tải APK trực tiếp</h3>
+            <p>Bấm <strong>"Tải file APK trực tiếp"</strong>, mở file đã tải trong thanh thông báo / Tệp tin, và chọn <strong>Cập nhật</strong>.</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <div class="step">3</div>
+          <div>
+            <h3>Cấp quyền trên Xiaomi / Android</h3>
+            <p>Nếu máy hỏi quyền, bật <strong>"Cho phép từ nguồn này"</strong> cho GMusic hoặc trình duyệt. Dữ liệu nhạc, playlist và đăng nhập được giữ nguyên khi cài đè cùng chữ ký.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>
