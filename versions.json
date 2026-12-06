@@ -1,5 +1,25 @@
 [
   {
+    "version": "2.0.2",
+    "buildNumber": 6,
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "Cập nhật GMusic: Cải tiến tab Thư viện (Logo về Trang chủ & Mục Nghệ sĩ đầy đủ)",
+    "releaseDate": "2026-12-06",
+    "releaseNotes": [
+      "1. Cải tiến tab Thư viện (Logo về Trang chủ & Mục Nghệ sĩ đầy đủ)",
+      "2. Nâng cấp giao diện tab Video: Short, Đề xuất cá nhân hóa, Tải xuống & Lịch sử xem theo ngày",
+      "3. Hoàn thiện trình phát video chuẩn YouTube, Hình trong hình (PiP) & thanh tiến trình chia đôi",
+      "4. Thêm tab Video YouTube không quảng cáo (nâng thanh điều hướng lên 5 tab)"
+    ],
+    "apkFileName": "GMusic-v2.0.2.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.0.2/GMusic-v2.0.2.apk",
+    "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.0.2.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "29.2 MB",
+    "isLatest": true
+  },
+  {
     "version": "2.0.1",
     "buildNumber": 5,
     "type": "patch",
@@ -17,7 +37,7 @@
     "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.0.1.apk",
     "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
     "fileSize": "29.2 MB",
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "1.2.2",
