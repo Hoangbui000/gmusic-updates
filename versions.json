@@ -1,5 +1,24 @@
 [
   {
+    "version": "1.0.0",
+    "buildNumber": 2,
+    "type": "major",
+    "typeName": "Major Update",
+    "title": "Cập nhật GMusic: Hoàn thiện 4 tính năng giao diện & đồng bộ ytm-rs",
+    "releaseDate": "2026-12-06",
+    "releaseNotes": [
+      "1. Hoàn thiện 4 tính năng giao diện & đồng bộ ytm-rs",
+      "2. Khắc phục đồng bộ playlist tài khoản YouTube Music",
+      "3. Hệ thống cập nhật đa thiết bị & OTA tương tự GGame"
+    ],
+    "apkFileName": "GMusic-v1.0.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v1.0.0/GMusic-v1.0.0.apk",
+    "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v1.0.0.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "51.2 MB",
+    "isLatest": true
+  },
+  {
     "version": "0.1.0",
     "buildNumber": 1,
     "type": "patch",
@@ -16,6 +35,6 @@
     "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v0.1.0.apk",
     "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
     "fileSize": "73.8 MB",
-    "isLatest": true
+    "isLatest": false
   }
 ]
