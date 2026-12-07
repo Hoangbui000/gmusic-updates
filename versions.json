@@ -1,5 +1,25 @@
 [
   {
+    "version": "2.7.0",
+    "buildNumber": 9,
+    "type": "minor",
+    "typeName": "Minor Update",
+    "title": "Cập nhật GMusic: Tách giọng hát Karaoke triệt để hơn, giữ nguyên ảnh gốc khi chỉnh Avatar & Rút gọn link chia sẻ Playlist",
+    "releaseDate": "2026-12-07",
+    "releaseNotes": [
+      "1. Tách giọng hát Karaoke triệt để hơn, giữ nguyên ảnh gốc khi chỉnh Avatar & Rút gọn link chia sẻ Playlist",
+      "2. Nâng cấp Chat, Cùng nghe / Cùng xem, Trình cắt Avatar, Menu bài hát & Chia sẻ Playlist ngoài ứng dụng",
+      "3. Tối ưu tốc độ build phát hành & Thêm GitHub Actions Release Workflow",
+      "4. Nâng cấp Check Update định kỳ & Tinh gọn màn hình Cài đặt"
+    ],
+    "apkFileName": "GMusic-v2.7.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.7.0/GMusic-v2.7.0.apk",
+    "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.7.0.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "17.7 MB",
+    "isLatest": true
+  },
+  {
     "version": "2.6.0",
     "buildNumber": 8,
     "type": "minor",
@@ -15,7 +35,7 @@
     "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.6.0.apk",
     "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
     "fileSize": "17.7 MB",
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.5.0",
