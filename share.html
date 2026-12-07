@@ -40,6 +40,7 @@
       const v = qs.get('v') || '';
       const list = qs.get('list') || '';
       const id = qs.get('id') || '';
+      const sid = qs.get('sid') || '';
       const ids = qs.get('ids') || '';
       const titleParam = qs.get('title') || '';
       const code = (qs.get('c') || qs.get('code') || '').toUpperCase();
@@ -53,18 +54,39 @@
         gmusicHostPath = 'song?v=' + encodeURIComponent(v) + (list ? '&list=' + encodeURIComponent(list) : '');
         fallbackUrl = 'https://music.youtube.com/watch?v=' + encodeURIComponent(v) + (list ? '&list=' + encodeURIComponent(list) : '');
         titleText = 'Đang mở bài hát trong GMusic...';
-      } else if (type === 'playlist' && list) {
-        gmusicHostPath = 'playlist?list=' + encodeURIComponent(list);
-        fallbackUrl = 'https://music.youtube.com/playlist?list=' + encodeURIComponent(list);
-        titleText = 'Đang mở danh sách phát trong GMusic...';
-      } else if (type === 'tracks' && ids) {
-        gmusicHostPath = 'tracks?ids=' + encodeURIComponent(ids) + (titleParam ? '&title=' + encodeURIComponent(titleParam) : '');
-        fallbackUrl = 'https://www.youtube.com/watch_videos?video_ids=' + encodeURIComponent(ids);
-        titleText = titleParam ? ('Đang mở "' + titleParam + '" trong GMusic...') : 'Đang mở danh sách phát trong GMusic...';
-      } else if (type === 'browse' && id) {
-        gmusicHostPath = 'browse?id=' + encodeURIComponent(id);
-        fallbackUrl = 'https://music.youtube.com/browse/' + encodeURIComponent(id);
-        titleText = 'Đang mở trang âm nhạc trong GMusic...';
+      } else if ((type === 'playlist' || type === 'shared_playlist') && (list || sid || ids)) {
+        const parts = [];
+        if (list) parts.push('list=' + encodeURIComponent(list));
+        if (sid) parts.push('sid=' + encodeURIComponent(sid));
+        if (ids) parts.push('ids=' + encodeURIComponent(ids));
+        if (titleParam) parts.push('title=' + encodeURIComponent(titleParam));
+        gmusicHostPath = 'playlist?' + parts.join('&');
+        fallbackUrl = list
+          ? 'https://music.youtube.com/playlist?list=' + encodeURIComponent(list)
+          : (ids ? 'https://www.youtube.com/watch_videos?video_ids=' + encodeURIComponent(ids) : 'https://music.youtube.com');
+        titleText = titleParam
+          ? ('Mở danh sách phát "' + titleParam + '" trong GMusic')
+          : 'Mở danh sách phát trong GMusic';
+      } else if (type === 'tracks' && (ids || sid)) {
+        const parts = [];
+        if (ids) parts.push('ids=' + encodeURIComponent(ids));
+        if (sid) parts.push('sid=' + encodeURIComponent(sid));
+        if (titleParam) parts.push('title=' + encodeURIComponent(titleParam));
+        gmusicHostPath = 'tracks?' + parts.join('&');
+        fallbackUrl = ids
+          ? 'https://www.youtube.com/watch_videos?video_ids=' + encodeURIComponent(ids)
+          : 'https://music.youtube.com';
+        titleText = titleParam
+          ? ('Mở danh sách phát "' + titleParam + '" trong GMusic')
+          : 'Mở danh sách phát trong GMusic';
+      } else if (type === 'browse' && (id || sid)) {
+        const parts = [];
+        if (id) parts.push('id=' + encodeURIComponent(id));
+        if (sid) parts.push('sid=' + encodeURIComponent(sid));
+        if (titleParam) parts.push('title=' + encodeURIComponent(titleParam));
+        gmusicHostPath = 'browse?' + parts.join('&');
+        fallbackUrl = id ? ('https://music.youtube.com/browse/' + encodeURIComponent(id)) : 'https://music.youtube.com';
+        titleText = titleParam ? ('Mở "' + titleParam + '" trong GMusic') : 'Đang mở trang âm nhạc trong GMusic...';
       } else if ((type === 'video' || type === 'short' || type === 'shorts') && v) {
         gmusicHostPath = 'video?v=' + encodeURIComponent(v);
         fallbackUrl = (type === 'short' || type === 'shorts')
@@ -78,6 +100,7 @@
       }
 
       const headingEl = document.getElementById('share-heading');
+      const descEl = document.getElementById('share-desc');
       const gmusicBtn = document.getElementById('open-gmusic-btn');
       const ytmBtn = document.getElementById('open-ytm-btn');
       headingEl.textContent = titleText;
@@ -91,34 +114,24 @@
       const customSchemeUrl = 'gmusic://' + gmusicHostPath;
       const ua = navigator.userAgent || '';
       const isAndroid = /Android/i.test(ua);
-      const isInAppWebView = /FBAN|FBAV|Messenger|Zalo|Line|Instagram|; wv\)/i.test(ua);
+      const isInAppWebView = /FBAN|FBAV|Messenger|Zalo|Line|Instagram|Telegram|WhatsApp|; wv\)/i.test(ua);
       const intentUrl = 'intent://' + gmusicHostPath +
-        '#Intent;scheme=gmusic;package=com.gmusic.app;S.browser_fallback_url=' +
-        encodeURIComponent(fallbackUrl) + ';end';
+        '#Intent;scheme=gmusic;package=com.gmusic.app;end';
 
-      gmusicBtn.href = isAndroid ? intentUrl : customSchemeUrl;
+      const targetLaunchUrl = (isAndroid && !isInAppWebView) ? intentUrl : customSchemeUrl;
+      gmusicBtn.href = targetLaunchUrl;
 
-      if (isAndroid && !isInAppWebView) {
-        window.location.replace(intentUrl);
-        setTimeout(function () {
-          if (document.visibilityState === 'visible') {
-            window.location.replace(fallbackUrl);
-          }
-        }, 1800);
-      } else {
-        const started = Date.now();
-        try {
-          const iframe = document.createElement('iframe');
-          iframe.style.display = 'none';
-          iframe.src = customSchemeUrl;
-          document.body.appendChild(iframe);
-        } catch (_) {}
-        setTimeout(function () {
-          if (document.visibilityState === 'visible' && Date.now() - started < 2200) {
-            window.location.replace(fallbackUrl);
-          }
-        }, 1200);
-      }
+      try {
+        window.location.href = targetLaunchUrl;
+      } catch (_) {}
+
+      setTimeout(function () {
+        if (document.visibilityState === 'visible') {
+          descEl.textContent = isInAppWebView
+            ? 'Nhấn nút "Mở trong GMusic" bên dưới. Nếu ứng dụng nhắn tin chặn mở trực tiếp, hãy chọn "Mở bằng trình duyệt" (Chrome) ở góc màn hình.'
+            : 'Nhấn nút "Mở trong GMusic" bên dưới để mở trực tiếp trong ứng dụng GMusic đã cài đặt.';
+        }
+      }, 1400);
     })();
   </script>
 </body>
