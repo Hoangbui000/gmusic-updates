@@ -1,5 +1,27 @@
 [
   {
+    "version": "2.5.0",
+    "buildNumber": 7,
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "Cập nhật GMusic: Nâng cấp Check Update định kỳ & Tinh gọn màn hình Cài đặt",
+    "releaseDate": "2026-12-07",
+    "releaseNotes": [
+      "1. Nâng cấp Check Update định kỳ & Tinh gọn màn hình Cài đặt",
+      "2. Thêm chế độ Karaoke tách lời thời gian thực cho bài hát bất kỳ",
+      "3. Cải tiến điều hướng, Menu trượt bên trái, Vuốt thu nhỏ trình phát & Làm mới thông minh",
+      "4. Nâng cấp Cùng nghe / Cùng xem (Jam), Đầu ra âm thanh, Nhận diện bài hát & Chia sẻ liên kết thông minh",
+      "5. Chat trực tuyến (Firebase Realtime Database), Tìm kiếm người dùng & Thống kê nghe nhạc",
+      "6. Theo dõi kênh YouTube & Lịch sử tìm kiếm gần đây"
+    ],
+    "apkFileName": "GMusic-v2.5.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.5.0/GMusic-v2.5.0.apk",
+    "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.5.0.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "29.2 MB",
+    "isLatest": true
+  },
+  {
     "version": "2.0.2",
     "buildNumber": 6,
     "type": "patch",
@@ -17,7 +39,7 @@
     "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.0.2.apk",
     "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
     "fileSize": "29.2 MB",
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.0.1",
