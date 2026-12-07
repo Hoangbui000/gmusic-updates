@@ -1,5 +1,23 @@
 [
   {
+    "version": "2.6.0",
+    "buildNumber": 8,
+    "type": "minor",
+    "typeName": "Minor Update",
+    "title": "Cập nhật GMusic: Nâng cấp Chat, Cùng nghe / Cùng xem, Trình cắt Avatar, Menu bài hát & Chia sẻ Playlist ngoài ứng dụng",
+    "releaseDate": "2026-12-07",
+    "releaseNotes": [
+      "1. Nâng cấp Chat, Cùng nghe / Cùng xem, Trình cắt Avatar, Menu bài hát & Chia sẻ Playlist ngoài ứng dụng",
+      "2. Tối ưu tốc độ build phát hành & Thêm GitHub Actions Release Workflow"
+    ],
+    "apkFileName": "GMusic-v2.6.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.6.0/GMusic-v2.6.0.apk",
+    "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.6.0.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "17.7 MB",
+    "isLatest": true
+  },
+  {
     "version": "2.5.0",
     "buildNumber": 7,
     "type": "patch",
@@ -19,7 +37,7 @@
     "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.5.0.apk",
     "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
     "fileSize": "29.2 MB",
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.0.2",
