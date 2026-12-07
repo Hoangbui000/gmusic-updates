@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:site_name" content="GMusic">
+  <meta property="og:title" content="Nghe nhạc trên GMusic">
+  <meta property="og:description" content="Mở liên kết trực tiếp trong GMusic hoặc phát trên YouTube Music nếu chưa cài ứng dụng.">
+  <title>Mở bằng GMusic</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .share-shell { max-width: 520px; margin: 48px auto; padding: 20px; }
+    .share-card { background: rgba(24, 24, 30, 0.92); border: 1px solid rgba(255,255,255,0.1); border-radius: 20px; padding: 28px 24px; text-align: center; }
+    .share-badge { display: inline-block; padding: 5px 12px; border-radius: 999px; background: rgba(255,42,65,0.18); color: #ff5d70; font-weight: 700; font-size: 12px; margin-bottom: 14px; }
+    .share-title { font-size: 22px; font-weight: 800; margin: 0 0 8px; color: #fff; }
+    .share-sub { font-size: 14px; color: rgba(255,255,255,0.72); margin: 0 0 22px; line-height: 1.5; }
+    .share-actions { display: flex; flex-direction: column; gap: 10px; }
+    .share-actions .btn { width: 100%; text-align: center; justify-content: center; box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <div class="shell share-shell">
+    <div class="share-card">
+      <div class="share-badge">GMusic Smart Link</div>
+      <h1 id="share-heading" class="share-title">Đang mở trong GMusic...</h1>
+      <p id="share-desc" class="share-sub">
+        Nếu thiết bị đã cài GMusic, ứng dụng sẽ tự động mở nội dung này. Nếu chưa cài, bạn sẽ được chuyển sang YouTube Music.
+      </p>
+      <div class="share-actions">
+        <a id="open-gmusic-btn" href="#" class="btn btn-primary">Mở trong GMusic</a>
+        <a id="open-ytm-btn" href="https://music.youtube.com" class="btn btn-secondary">Mở trên YouTube Music</a>
+        <a href="index.html" class="btn btn-ghost">Tải ứng dụng GMusic (APK)</a>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const qs = new URLSearchParams(window.location.search);
+      const type = (qs.get('type') || '').toLowerCase();
+      const v = qs.get('v') || '';
+      const list = qs.get('list') || '';
+      const id = qs.get('id') || '';
+      const ids = qs.get('ids') || '';
+      const titleParam = qs.get('title') || '';
+      const code = (qs.get('c') || qs.get('code') || '').toUpperCase();
+      const mode = qs.get('mode') === 'watch' ? 'watch' : 'listen';
+
+      let gmusicHostPath = '';
+      let fallbackUrl = 'https://music.youtube.com';
+      let titleText = 'Mở nội dung trong GMusic';
+
+      if (type === 'song' && v) {
+        gmusicHostPath = 'song?v=' + encodeURIComponent(v) + (list ? '&list=' + encodeURIComponent(list) : '');
+        fallbackUrl = 'https://music.youtube.com/watch?v=' + encodeURIComponent(v) + (list ? '&list=' + encodeURIComponent(list) : '');
+        titleText = 'Đang mở bài hát trong GMusic...';
+      } else if (type === 'playlist' && list) {
+        gmusicHostPath = 'playlist?list=' + encodeURIComponent(list);
+        fallbackUrl = 'https://music.youtube.com/playlist?list=' + encodeURIComponent(list);
+        titleText = 'Đang mở danh sách phát trong GMusic...';
+      } else if (type === 'tracks' && ids) {
+        gmusicHostPath = 'tracks?ids=' + encodeURIComponent(ids) + (titleParam ? '&title=' + encodeURIComponent(titleParam) : '');
+        fallbackUrl = 'https://www.youtube.com/watch_videos?video_ids=' + encodeURIComponent(ids);
+        titleText = titleParam ? ('Đang mở "' + titleParam + '" trong GMusic...') : 'Đang mở danh sách phát trong GMusic...';
+      } else if (type === 'browse' && id) {
+        gmusicHostPath = 'browse?id=' + encodeURIComponent(id);
+        fallbackUrl = 'https://music.youtube.com/browse/' + encodeURIComponent(id);
+        titleText = 'Đang mở trang âm nhạc trong GMusic...';
+      } else if ((type === 'video' || type === 'short' || type === 'shorts') && v) {
+        gmusicHostPath = 'video?v=' + encodeURIComponent(v);
+        fallbackUrl = (type === 'short' || type === 'shorts')
+          ? 'https://www.youtube.com/shorts/' + encodeURIComponent(v)
+          : 'https://www.youtube.com/watch?v=' + encodeURIComponent(v);
+        titleText = 'Đang mở video trong GMusic...';
+      } else if (type === 'jam' && code) {
+        gmusicHostPath = 'jam?c=' + encodeURIComponent(code) + '&mode=' + encodeURIComponent(mode);
+        fallbackUrl = window.location.origin + window.location.pathname.replace(/share\.html$/, 'index.html');
+        titleText = (mode === 'watch' ? 'Tham gia phòng Cùng xem ' : 'Tham gia phòng Cùng nghe ') + code;
+      }
+
+      const headingEl = document.getElementById('share-heading');
+      const gmusicBtn = document.getElementById('open-gmusic-btn');
+      const ytmBtn = document.getElementById('open-ytm-btn');
+      headingEl.textContent = titleText;
+      ytmBtn.href = fallbackUrl;
+
+      if (!gmusicHostPath) {
+        gmusicBtn.href = 'gmusic://open';
+        return;
+      }
+
+      const customSchemeUrl = 'gmusic://' + gmusicHostPath;
+      const ua = navigator.userAgent || '';
+      const isAndroid = /Android/i.test(ua);
+      const isInAppWebView = /FBAN|FBAV|Messenger|Zalo|Line|Instagram|; wv\)/i.test(ua);
+      const intentUrl = 'intent://' + gmusicHostPath +
+        '#Intent;scheme=gmusic;package=com.gmusic.app;S.browser_fallback_url=' +
+        encodeURIComponent(fallbackUrl) + ';end';
+
+      gmusicBtn.href = isAndroid ? intentUrl : customSchemeUrl;
+
+      if (isAndroid && !isInAppWebView) {
+        window.location.replace(intentUrl);
+        setTimeout(function () {
+          if (document.visibilityState === 'visible') {
+            window.location.replace(fallbackUrl);
+          }
+        }, 1800);
+      } else {
+        const started = Date.now();
+        try {
+          const iframe = document.createElement('iframe');
+          iframe.style.display = 'none';
+          iframe.src = customSchemeUrl;
+          document.body.appendChild(iframe);
+        } catch (_) {}
+        setTimeout(function () {
+          if (document.visibilityState === 'visible' && Date.now() - started < 2200) {
+            window.location.replace(fallbackUrl);
+          }
+        }, 1200);
+      }
+    })();
+  </script>
+</body>
+</html>
