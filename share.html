@@ -40,7 +40,8 @@
       const v = qs.get('v') || '';
       const list = qs.get('list') || '';
       const id = qs.get('id') || '';
-      const sid = qs.get('sid') || '';
+      const shortId = qs.get('p') || '';
+      const sid = shortId || qs.get('sid') || '';
       const ids = qs.get('ids') || '';
       const titleParam = qs.get('title') || '';
       const code = (qs.get('c') || qs.get('code') || '').toUpperCase();
@@ -49,24 +50,28 @@
       let gmusicHostPath = '';
       let fallbackUrl = 'https://music.youtube.com';
       let titleText = 'Mở nội dung trong GMusic';
+      let hasCustomAuthorDesc = false;
 
       if (type === 'song' && v) {
         gmusicHostPath = 'song?v=' + encodeURIComponent(v) + (list ? '&list=' + encodeURIComponent(list) : '');
         fallbackUrl = 'https://music.youtube.com/watch?v=' + encodeURIComponent(v) + (list ? '&list=' + encodeURIComponent(list) : '');
         titleText = 'Đang mở bài hát trong GMusic...';
-      } else if ((type === 'playlist' || type === 'shared_playlist') && (list || sid || ids)) {
-        const parts = [];
-        if (list) parts.push('list=' + encodeURIComponent(list));
-        if (sid) parts.push('sid=' + encodeURIComponent(sid));
-        if (ids) parts.push('ids=' + encodeURIComponent(ids));
-        if (titleParam) parts.push('title=' + encodeURIComponent(titleParam));
-        gmusicHostPath = 'playlist?' + parts.join('&');
+      } else if (shortId || ((type === 'playlist' || type === 'shared_playlist') && (list || sid || ids))) {
+        if (sid) {
+          gmusicHostPath = 'playlist?sid=' + encodeURIComponent(sid);
+        } else {
+          const parts = [];
+          if (list) parts.push('list=' + encodeURIComponent(list));
+          if (ids) parts.push('ids=' + encodeURIComponent(ids));
+          if (titleParam) parts.push('title=' + encodeURIComponent(titleParam));
+          gmusicHostPath = 'playlist?' + parts.join('&');
+        }
         fallbackUrl = list
           ? 'https://music.youtube.com/playlist?list=' + encodeURIComponent(list)
           : (ids ? 'https://www.youtube.com/watch_videos?video_ids=' + encodeURIComponent(ids) : 'https://music.youtube.com');
         titleText = titleParam
           ? ('Mở danh sách phát "' + titleParam + '" trong GMusic')
-          : 'Mở danh sách phát trong GMusic';
+          : 'Đang mở danh sách phát trong GMusic...';
       } else if (type === 'tracks' && (ids || sid)) {
         const parts = [];
         if (ids) parts.push('ids=' + encodeURIComponent(ids));
@@ -106,6 +111,24 @@
       headingEl.textContent = titleText;
       ytmBtn.href = fallbackUrl;
 
+      if (sid) {
+        fetch('https://gmusic-online-default-rtdb.asia-southeast1.firebasedatabase.app/gmusic/shared_playlists/' + encodeURIComponent(sid) + '.json')
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (data) {
+            if (!data || !data.title) return;
+            headingEl.textContent = data.title;
+            document.title = data.title + ' — GMusic';
+            if (data.creatorName) {
+              descEl.textContent = 'Tác giả: ' + data.creatorName + ' • Nhấn "Mở trong GMusic" để xem danh sách phát này.';
+              hasCustomAuthorDesc = true;
+            }
+            if (data.listId) {
+              ytmBtn.href = 'https://music.youtube.com/playlist?list=' + encodeURIComponent(data.listId);
+            }
+          })
+          .catch(function () {});
+      }
+
       if (!gmusicHostPath) {
         gmusicBtn.href = 'gmusic://open';
         return;
@@ -126,7 +149,7 @@
       } catch (_) {}
 
       setTimeout(function () {
-        if (document.visibilityState === 'visible') {
+        if (document.visibilityState === 'visible' && !hasCustomAuthorDesc) {
           descEl.textContent = isInAppWebView
             ? 'Nhấn nút "Mở trong GMusic" bên dưới. Nếu ứng dụng nhắn tin chặn mở trực tiếp, hãy chọn "Mở bằng trình duyệt" (Chrome) ở góc màn hình.'
             : 'Nhấn nút "Mở trong GMusic" bên dưới để mở trực tiếp trong ứng dụng GMusic đã cài đặt.';
