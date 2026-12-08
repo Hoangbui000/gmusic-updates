@@ -62,6 +62,7 @@ function renderHero() {
   const notesEl = document.getElementById('latest-notes');
   const openAppBtn = document.getElementById('open-app-btn');
   const dlBtn = document.getElementById('download-apk-btn');
+  const winBtn = document.getElementById('download-win-btn');
   const ghBtn = document.getElementById('github-link-btn');
   const hintEl = document.getElementById('portal-hint');
 
@@ -81,11 +82,26 @@ function renderHero() {
   }
 
   if (dlBtn) {
+    const cloudUrl = String(latest.downloadUrl || '');
     const localHref = latest.apkFileName && latest.apkFileName !== 'GMusic-latest.apk'
       ? `downloads/${encodeURIComponent(latest.apkFileName)}`
       : 'download-latest';
-    dlBtn.href = localHref;
+    const isRemote = !portalInfo && /^https?:\/\//i.test(cloudUrl);
+    dlBtn.href = isRemote ? cloudUrl : localHref;
     dlBtn.setAttribute('download', latest.apkFileName || `GMusic-v${latest.version}.apk`);
+  }
+
+  if (winBtn) {
+    const d = latest.desktop;
+    const winHref = d && (d.installerUrl || '');
+    if (winHref) {
+      winBtn.href = winHref;
+      winBtn.textContent = `Tải Windows Setup (${d.fileSizeInstaller || '.exe'})`;
+      if (d.installerFileName) winBtn.setAttribute('download', d.installerFileName);
+      winBtn.classList.remove('hidden');
+    } else {
+      winBtn.classList.add('hidden');
+    }
   }
 
   if (ghBtn) {
@@ -124,9 +140,12 @@ function renderCatalog() {
 
   grid.innerHTML = filtered.map(v => {
     const notes = Array.isArray(v.releaseNotes) ? v.releaseNotes : [v.releaseNotes].filter(Boolean);
-    const apkHref = v.apkFileName && v.apkFileName !== 'GMusic-latest.apk'
+    const localApk = v.apkFileName && v.apkFileName !== 'GMusic-latest.apk'
       ? `downloads/${encodeURIComponent(v.apkFileName)}`
       : 'download-latest';
+    const apkHref = (!portalInfo && /^https?:\/\//i.test(String(v.downloadUrl || '')))
+      ? v.downloadUrl
+      : localApk;
     return `
       <article class="ver-card ${v.isLatest ? 'is-latest' : ''}">
         <div class="ver-top">
@@ -142,6 +161,7 @@ function renderCatalog() {
         <div class="card-foot">
           <a href="${escapeHtml(buildDeepLink(v))}" class="btn btn-sm btn-primary">Mở app cập nhật</a>
           <a href="${escapeHtml(apkHref)}" download="${escapeHtml(v.apkFileName || `GMusic-v${v.version}.apk`)}" class="btn btn-sm btn-secondary">Tải APK</a>
+          ${v.desktop && v.desktop.installerUrl ? `<a href="${escapeHtml(v.desktop.installerUrl)}" download="${escapeHtml(v.desktop.installerFileName || `GMusic-v${v.version}-Setup.exe`)}" class="btn btn-sm btn-secondary">Windows (.exe)</a>` : ''}
         </div>
       </article>
     `;
