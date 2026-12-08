@@ -40,10 +40,12 @@ async function loadPortal() {
   renderCatalog();
 }
 
+function resolveManifestUrl() {
+  return (portalInfo && portalInfo.manifestUrl) || new URL('versions.json', window.location.href).href;
+}
+
 function buildDeepLink(release) {
-  const manifestUrl = portalInfo && portalInfo.manifestUrl
-    ? portalInfo.manifestUrl
-    : (window.location.origin + '/versions.json');
+  const manifestUrl = resolveManifestUrl();
   const params = new URLSearchParams();
   params.set('manifest', manifestUrl);
   if (release && release.version) params.set('version', release.version);
@@ -115,7 +117,7 @@ function renderHero() {
   }
 
   if (hintEl) {
-    const mUrl = (portalInfo && portalInfo.manifestUrl) || (window.location.origin + '/versions.json');
+    const mUrl = resolveManifestUrl();
     hintEl.innerHTML = `Nguồn OTA cho Settings app: <code>${escapeHtml(mUrl)}</code>`;
   }
 }
@@ -189,7 +191,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const copyBtn = document.getElementById('copy-manifest-btn');
   if (copyBtn) {
     copyBtn.addEventListener('click', async () => {
-      const mUrl = (portalInfo && portalInfo.manifestUrl) || (window.location.origin + '/versions.json');
+      const mUrl = resolveManifestUrl();
       try {
         await navigator.clipboard.writeText(mUrl);
         showToast('Đã sao chép link OTA: ' + mUrl);
