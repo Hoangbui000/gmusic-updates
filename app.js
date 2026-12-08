@@ -65,8 +65,6 @@ function renderHero() {
   const openAppBtn = document.getElementById('open-app-btn');
   const dlBtn = document.getElementById('download-apk-btn');
   const winBtn = document.getElementById('download-win-btn');
-  const ghBtn = document.getElementById('github-link-btn');
-  const hintEl = document.getElementById('portal-hint');
 
   if (titleEl) titleEl.textContent = `GMusic v${latest.version}${latest.buildNumber ? ` (Build ${latest.buildNumber})` : ''}`;
   if (descEl) descEl.textContent = latest.title || 'Bản phát hành mới nhất của GMusic';
@@ -98,27 +96,13 @@ function renderHero() {
     const winHref = d && (d.installerUrl || '');
     if (winHref) {
       winBtn.href = winHref;
-      winBtn.textContent = `Tải Windows Setup (${d.fileSizeInstaller || '.exe'})`;
+      winBtn.textContent = 'Download for Desktop';
+      winBtn.title = d.fileSizeInstaller ? `${d.installerFileName || 'Setup.exe'} (${d.fileSizeInstaller})` : '';
       if (d.installerFileName) winBtn.setAttribute('download', d.installerFileName);
       winBtn.classList.remove('hidden');
     } else {
       winBtn.classList.add('hidden');
     }
-  }
-
-  if (ghBtn) {
-    const dl = String(latest.downloadUrl || '');
-    if (dl.startsWith('https://github.com/')) {
-      ghBtn.href = dl;
-      ghBtn.classList.remove('hidden');
-    } else {
-      ghBtn.classList.add('hidden');
-    }
-  }
-
-  if (hintEl) {
-    const mUrl = resolveManifestUrl();
-    hintEl.innerHTML = `Nguồn OTA cho Settings app: <code>${escapeHtml(mUrl)}</code>`;
   }
 }
 
@@ -162,8 +146,8 @@ function renderCatalog() {
         <ul class="notes-list">${notes.map(n => `<li>${escapeHtml(n)}</li>`).join('')}</ul>
         <div class="card-foot">
           <a href="${escapeHtml(buildDeepLink(v))}" class="btn btn-sm btn-primary">Mở app cập nhật</a>
-          <a href="${escapeHtml(apkHref)}" download="${escapeHtml(v.apkFileName || `GMusic-v${v.version}.apk`)}" class="btn btn-sm btn-secondary">Tải APK</a>
-          ${v.desktop && v.desktop.installerUrl ? `<a href="${escapeHtml(v.desktop.installerUrl)}" download="${escapeHtml(v.desktop.installerFileName || `GMusic-v${v.version}-Setup.exe`)}" class="btn btn-sm btn-secondary">Windows (.exe)</a>` : ''}
+          <a href="${escapeHtml(apkHref)}" download="${escapeHtml(v.apkFileName || `GMusic-v${v.version}.apk`)}" class="btn btn-sm btn-secondary">Download for Mobile</a>
+          ${v.desktop && v.desktop.installerUrl ? `<a href="${escapeHtml(v.desktop.installerUrl)}" download="${escapeHtml(v.desktop.installerFileName || `GMusic-v${v.version}-Setup.exe`)}" class="btn btn-sm btn-secondary">Download for Desktop</a>` : ''}
         </div>
       </article>
     `;
