@@ -17,7 +17,14 @@
     "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.7.0.apk",
     "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
     "fileSize": "17.7 MB",
-    "isLatest": true
+    "isLatest": true,
+    "desktop": {
+      "installerFileName": "GMusic-v2.7.0-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.7.0/GMusic-v2.7.0-Setup.exe",
+      "fileSizeInstaller": "152.8 MB",
+      "sha256Installer": "4189966e21a01fc211331f66dca23aeb880a4a6ad9117ec8ce8fe2b6269b7914",
+      "sha256": "4189966e21a01fc211331f66dca23aeb880a4a6ad9117ec8ce8fe2b6269b7914"
+    }
   },
   {
     "version": "2.6.0",
