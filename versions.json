@@ -1,5 +1,33 @@
 [
   {
+    "version": "2.17.0",
+    "buildNumber": 15,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "Cập nhật GMusic: Rà soát và khắc phục toàn diện các lỗi ảnh hưởng phát nhạc, xem video, tải xuống, đồng bộ và giao diện trên cả Android & Desktop (`docs/BUG_AUDIT_AND_FIX_PLAN.md`)",
+    "releaseDate": "2026-12-09",
+    "releaseNotes": [
+      "1. Rà soát và khắc phục toàn diện các lỗi ảnh hưởng phát nhạc, xem video, tải xuống, đồng bộ và giao diện trên cả Android & Desktop (`docs/BUG_AUDIT_AND_FIX_PLAN.md`)",
+      "2. Thêm thiết bị Desktop máy tính hiện tại vào tab USB (trực tiếp) của `UPDATE_APP.bat`",
+      "3. Khắc phục triệt để lỗi mất âm thanh khi phát nhạc trên phiên bản Desktop",
+      "4. Nâng cấp Mini-player Desktop, Thông báo màn hình khóa di động, Mã đăng nhập 8 ký tự qua Gmail, Đồng bộ Cloud theo chu kỳ & Mượt hóa MV bài hát (v2.16.0)"
+    ],
+    "apkFileName": "GMusic-v2.17.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.17.0/GMusic-v2.17.0.apk",
+    "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.17.0.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "18.2 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.17.0-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.17.0/GMusic-v2.17.0-Setup.exe",
+      "fileSizeInstaller": "112.5 MB",
+      "sha256Installer": "62dbeded8b134894dfe67bb0db1a2aa5c24e8e5ac1ea47ab9143ef81ee9473a3",
+      "sha256": "62dbeded8b134894dfe67bb0db1a2aa5c24e8e5ac1ea47ab9143ef81ee9473a3"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.16.0",
     "buildNumber": 14,
     "releaseTarget": "both",
@@ -25,7 +53,7 @@
       "sha256Installer": "f76d556882929b3fad7523ef7926ddd808ca0807c3ebc2575e74a7c7c6cc035a",
       "sha256": "f76d556882929b3fad7523ef7926ddd808ca0807c3ebc2575e74a7c7c6cc035a"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.15.1",
