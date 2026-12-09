@@ -21,9 +21,9 @@
     "desktop": {
       "installerFileName": "GMusic-v2.7.0-Setup.exe",
       "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.7.0/GMusic-v2.7.0-Setup.exe",
-      "fileSizeInstaller": "152.8 MB",
-      "sha256Installer": "e1622624d37810984adbeaa1fdc562531e465bfffa8a40ee8dcecfce25766720",
-      "sha256": "e1622624d37810984adbeaa1fdc562531e465bfffa8a40ee8dcecfce25766720"
+      "fileSizeInstaller": "64.8 MB",
+      "sha256Installer": "c710d257fefb86939cb431163a5dfce4cf5baa573d5374ac6ac18debcb375f99",
+      "sha256": "c710d257fefb86939cb431163a5dfce4cf5baa573d5374ac6ac18debcb375f99"
     }
   },
   {
