@@ -57,15 +57,12 @@
         fallbackUrl = 'https://music.youtube.com/watch?v=' + encodeURIComponent(v) + (list ? '&list=' + encodeURIComponent(list) : '');
         titleText = 'Đang mở bài hát trong GMusic...';
       } else if (shortId || ((type === 'playlist' || type === 'shared_playlist') && (list || sid || ids))) {
-        if (sid) {
-          gmusicHostPath = 'playlist?sid=' + encodeURIComponent(sid);
-        } else {
-          const parts = [];
-          if (list) parts.push('list=' + encodeURIComponent(list));
-          if (ids) parts.push('ids=' + encodeURIComponent(ids));
-          if (titleParam) parts.push('title=' + encodeURIComponent(titleParam));
-          gmusicHostPath = 'playlist?' + parts.join('&');
-        }
+        const parts = [];
+        if (sid) parts.push('sid=' + encodeURIComponent(sid));
+        if (list) parts.push('list=' + encodeURIComponent(list));
+        if (ids) parts.push('ids=' + encodeURIComponent(ids));
+        if (titleParam) parts.push('title=' + encodeURIComponent(titleParam));
+        gmusicHostPath = 'playlist?' + parts.join('&');
         fallbackUrl = list
           ? 'https://music.youtube.com/playlist?list=' + encodeURIComponent(list)
           : (ids ? 'https://www.youtube.com/watch_videos?video_ids=' + encodeURIComponent(ids) : 'https://music.youtube.com');
