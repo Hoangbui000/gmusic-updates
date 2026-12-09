@@ -20,9 +20,9 @@
     "desktop": {
       "installerFileName": "GMusic-v2.14.0-Setup.exe",
       "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.14.0/GMusic-v2.14.0-Setup.exe",
-      "fileSizeInstaller": "112.1 MB",
-      "sha256Installer": "2dc95daa961a58587d0aca10e66a274c0bef40c3cdc86380657c0965ea40c835",
-      "sha256": "2dc95daa961a58587d0aca10e66a274c0bef40c3cdc86380657c0965ea40c835"
+      "fileSizeInstaller": "112.2 MB",
+      "sha256Installer": "cef7596d8862285a16df5f4ea6acd9946841a058124ad4bc38d87ee00f3d8f02",
+      "sha256": "cef7596d8862285a16df5f4ea6acd9946841a058124ad4bc38d87ee00f3d8f02"
     },
     "isLatest": true
   },
