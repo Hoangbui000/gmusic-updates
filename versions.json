@@ -1,5 +1,33 @@
 [
   {
+    "version": "2.15.1",
+    "buildNumber": 13,
+    "releaseTarget": "desktop",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "Cập nhật GMusic: Khắc phục lỗi không thể tự động cập nhật Desktop khi cài đặt ở thư mục tùy chỉnh",
+    "releaseDate": "2026-12-09",
+    "releaseNotes": [
+      "1. Khắc phục lỗi không thể tự động cập nhật Desktop khi cài đặt ở thư mục tùy chỉnh",
+      "2. Sửa âm thanh Desktop, đăng nhập Spotify, đồng bộ ảnh đại diện, quản lý bài hát trong danh sách phát & nâng cấp tab Video (v2.15.0)",
+      "3. Sửa lỗi đăng nhập Google Desktop, lỗi phông chữ UTF-8, nâng cấp đầu ra âm thanh, lời bài hát chạy màu dần & tăng tốc phát video",
+      "4. Khắc phục lỗi mở Thư viện Desktop & nâng cấp trình cài đặt Windows `Setup.exe`"
+    ],
+    "apkFileName": "",
+    "downloadUrl": "",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "112.3 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.15.1-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.15.1/GMusic-v2.15.1-Setup.exe",
+      "fileSizeInstaller": "112.3 MB",
+      "sha256Installer": "8c24a35afb47cecf972a1b53478b6a728e11c705d00e8031642893111125710d",
+      "sha256": "8c24a35afb47cecf972a1b53478b6a728e11c705d00e8031642893111125710d"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.15.0",
     "buildNumber": 12,
     "releaseTarget": "both",
@@ -25,7 +53,7 @@
       "sha256Installer": "c5719e76f88cdbcb3403261fc3703cebd48424f571347a3d5d84e24dd5ab0f22",
       "sha256": "c5719e76f88cdbcb3403261fc3703cebd48424f571347a3d5d84e24dd5ab0f22"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.14.1",
