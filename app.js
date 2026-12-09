@@ -81,22 +81,35 @@ function renderHero() {
     openAppBtn.href = buildDeepLink(latest);
   }
 
+  const latestMobile = versions.find(v => v.isLatest && (v.downloadUrl || v.lanDownloadUrl))
+    || versions.find(v => v.downloadUrl || v.lanDownloadUrl)
+    || latest;
+  const latestDesktop = versions.find(v => v.isLatest && v.desktop && (v.desktop.installerUrl || v.desktop.lanInstallerUrl))
+    || versions.find(v => v.desktop && (v.desktop.installerUrl || v.desktop.lanInstallerUrl));
+
   if (dlBtn) {
-    const cloudUrl = String(latest.downloadUrl || '');
-    const localHref = latest.apkFileName && latest.apkFileName !== 'GMusic-latest.apk'
-      ? `downloads/${encodeURIComponent(latest.apkFileName)}`
+    const cloudUrl = String((latestMobile && latestMobile.downloadUrl) || '');
+    const apkFile = (latestMobile && latestMobile.apkFileName) || `GMusic-v${latestMobile ? latestMobile.version : latest.version}.apk`;
+    const localHref = apkFile && apkFile !== 'GMusic-latest.apk'
+      ? `downloads/${encodeURIComponent(apkFile)}`
       : 'download-latest';
     const isRemote = !portalInfo && /^https?:\/\//i.test(cloudUrl);
-    dlBtn.href = isRemote ? cloudUrl : localHref;
-    dlBtn.setAttribute('download', latest.apkFileName || `GMusic-v${latest.version}.apk`);
+    dlBtn.href = isRemote ? cloudUrl : (cloudUrl || localHref);
+    dlBtn.textContent = latestMobile && latestMobile.version !== latest.version
+      ? `Download for Mobile (v${latestMobile.version})`
+      : 'Download for Mobile';
+    dlBtn.setAttribute('download', apkFile);
+    dlBtn.classList.toggle('hidden', !latestMobile || (!latestMobile.downloadUrl && !latestMobile.apkFileName));
   }
 
   if (winBtn) {
-    const d = latest.desktop;
-    const winHref = d && (d.installerUrl || '');
+    const d = latestDesktop && latestDesktop.desktop;
+    const winHref = d && (d.installerUrl || d.lanInstallerUrl || '');
     if (winHref) {
       winBtn.href = winHref;
-      winBtn.textContent = 'Download for Desktop';
+      winBtn.textContent = latestDesktop.version !== latest.version
+        ? `Download for Desktop (v${latestDesktop.version})`
+        : 'Download for Desktop';
       winBtn.title = d.fileSizeInstaller ? `${d.installerFileName || 'Setup.exe'} (${d.fileSizeInstaller})` : '';
       if (d.installerFileName) winBtn.setAttribute('download', d.installerFileName);
       winBtn.classList.remove('hidden');
@@ -126,12 +139,14 @@ function renderCatalog() {
 
   grid.innerHTML = filtered.map(v => {
     const notes = Array.isArray(v.releaseNotes) ? v.releaseNotes : [v.releaseNotes].filter(Boolean);
+    const hasMobile = Boolean(v.downloadUrl || (v.apkFileName && v.releaseTarget !== 'desktop'));
     const localApk = v.apkFileName && v.apkFileName !== 'GMusic-latest.apk'
       ? `downloads/${encodeURIComponent(v.apkFileName)}`
       : 'download-latest';
     const apkHref = (!portalInfo && /^https?:\/\//i.test(String(v.downloadUrl || '')))
       ? v.downloadUrl
-      : localApk;
+      : (v.downloadUrl || localApk);
+    const deskUrl = v.desktop && (v.desktop.installerUrl || v.desktop.lanInstallerUrl);
     return `
       <article class="ver-card ${v.isLatest ? 'is-latest' : ''}">
         <div class="ver-top">
@@ -146,8 +161,8 @@ function renderCatalog() {
         <ul class="notes-list">${notes.map(n => `<li>${escapeHtml(n)}</li>`).join('')}</ul>
         <div class="card-foot">
           <a href="${escapeHtml(buildDeepLink(v))}" class="btn btn-sm btn-primary">Mở app cập nhật</a>
-          <a href="${escapeHtml(apkHref)}" download="${escapeHtml(v.apkFileName || `GMusic-v${v.version}.apk`)}" class="btn btn-sm btn-secondary">Download for Mobile</a>
-          ${v.desktop && v.desktop.installerUrl ? `<a href="${escapeHtml(v.desktop.installerUrl)}" download="${escapeHtml(v.desktop.installerFileName || `GMusic-v${v.version}-Setup.exe`)}" class="btn btn-sm btn-secondary">Download for Desktop</a>` : ''}
+          ${hasMobile ? `<a href="${escapeHtml(apkHref)}" download="${escapeHtml(v.apkFileName || `GMusic-v${v.version}.apk`)}" class="btn btn-sm btn-secondary">Download for Mobile</a>` : ''}
+          ${deskUrl ? `<a href="${escapeHtml(deskUrl)}" download="${escapeHtml(v.desktop.installerFileName || `GMusic-v${v.version}-Setup.exe`)}" class="btn btn-sm btn-secondary">Download for Desktop</a>` : ''}
         </div>
       </article>
     `;
