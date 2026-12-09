@@ -1,5 +1,33 @@
 [
   {
+    "version": "2.16.0",
+    "buildNumber": 14,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "Cập nhật GMusic: Nâng cấp Mini-player Desktop, Thông báo màn hình khóa di động, Mã đăng nhập 8 ký tự qua Gmail, Đồng bộ Cloud theo chu kỳ & Mượt hóa MV bài hát (v2.16.0)",
+    "releaseDate": "2026-12-09",
+    "releaseNotes": [
+      "1. Nâng cấp Mini-player Desktop, Thông báo màn hình khóa di động, Mã đăng nhập 8 ký tự qua Gmail, Đồng bộ Cloud theo chu kỳ & Mượt hóa MV bài hát (v2.16.0)",
+      "2. Thêm nút \"Xóa GMusic\" ở cuối Cài đặt Desktop & nâng cấp giao diện trình gỡ cài đặt sạch hoàn toàn (`GMusicUninstall.exe`)",
+      "3. Khắc phục lỗi không thể tự động cập nhật Desktop khi cài đặt ở thư mục tùy chỉnh",
+      "4. Sửa âm thanh Desktop, đăng nhập Spotify, đồng bộ ảnh đại diện, quản lý bài hát trong danh sách phát & nâng cấp tab Video (v2.15.0)"
+    ],
+    "apkFileName": "GMusic-v2.16.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.16.0/GMusic-v2.16.0.apk",
+    "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.16.0.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "18.2 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.16.0-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.16.0/GMusic-v2.16.0-Setup.exe",
+      "fileSizeInstaller": "112.4 MB",
+      "sha256Installer": "f76d556882929b3fad7523ef7926ddd808ca0807c3ebc2575e74a7c7c6cc035a",
+      "sha256": "f76d556882929b3fad7523ef7926ddd808ca0807c3ebc2575e74a7c7c6cc035a"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.15.1",
     "buildNumber": 13,
     "releaseTarget": "desktop",
@@ -25,7 +53,7 @@
       "sha256Installer": "8c24a35afb47cecf972a1b53478b6a728e11c705d00e8031642893111125710d",
       "sha256": "8c24a35afb47cecf972a1b53478b6a728e11c705d00e8031642893111125710d"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.15.0",
