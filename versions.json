@@ -1,5 +1,33 @@
 [
   {
+    "version": "2.14.1",
+    "buildNumber": 11,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "Cập nhật GMusic: Sửa lỗi đăng nhập Google Desktop, lỗi phông chữ UTF-8, nâng cấp đầu ra âm thanh, lời bài hát chạy màu dần & tăng tốc phát video",
+    "releaseDate": "2026-12-09",
+    "releaseNotes": [
+      "1. Sửa lỗi đăng nhập Google Desktop, lỗi phông chữ UTF-8, nâng cấp đầu ra âm thanh, lời bài hát chạy màu dần & tăng tốc phát video",
+      "2. Khắc phục lỗi mở Thư viện Desktop & nâng cấp trình cài đặt Windows `Setup.exe`",
+      "3. Khắc phục lỗi mở lại hoặc bấm shortcut Desktop không đưa cửa sổ GMusic lên trên cùng",
+      "4. Tự động dọn thư mục DLL `native` của các phiên bản Desktop cũ sau khi khởi động bản mới"
+    ],
+    "apkFileName": "GMusic-v2.14.1.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.14.1/GMusic-v2.14.1.apk",
+    "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.14.1.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "40.3 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.14.1-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.14.1/GMusic-v2.14.1-Setup.exe",
+      "fileSizeInstaller": "112.2 MB",
+      "sha256Installer": "793451f20169224a92f974ea6041d6cb3fd9a38af45fc9d3bee740d8d7b08104",
+      "sha256": "793451f20169224a92f974ea6041d6cb3fd9a38af45fc9d3bee740d8d7b08104"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.14.0",
     "buildNumber": 10,
     "type": "patch",
@@ -24,7 +52,7 @@
       "sha256Installer": "cef7596d8862285a16df5f4ea6acd9946841a058124ad4bc38d87ee00f3d8f02",
       "sha256": "cef7596d8862285a16df5f4ea6acd9946841a058124ad4bc38d87ee00f3d8f02"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.7.0",
