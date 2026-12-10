@@ -1,5 +1,24 @@
 [
   {
+    "version": "2.17.2",
+    "buildNumber": 17,
+    "releaseTarget": "mobile",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic Android v2.17.2",
+    "releaseDate": "2026-12-10",
+    "releaseNotes": [
+      "Hiển thị mã GMusic Cloud sau khi đăng nhập bằng Google hoặc email.",
+      "Giữ phiên đăng nhập Cloud tối đa 10 phút khi Android đóng GMusic trong lúc chọn tài khoản. Mở lại mục Tài khoản Cloud để dán mã của phiên đó."
+    ],
+    "apkFileName": "GMusic-v2.17.2.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.17.2/GMusic-v2.17.2.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "18.2 MB",
+    "isLatest": true
+  },
+  {
     "version": "2.17.1",
     "buildNumber": 16,
     "releaseTarget": "mobile",
@@ -17,7 +36,7 @@
     "lanDownloadUrl": "",
     "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
     "fileSize": "18.2 MB",
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.17.0",
