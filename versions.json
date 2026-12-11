@@ -1,5 +1,34 @@
 [
   {
+    "version": "2.20.1",
+    "buildNumber": 24,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.20.1",
+    "releaseDate": "2026-12-11",
+    "releaseNotes": [
+      "Hộp thư hiển thị tên kênh theo dõi, tiêu đề, ảnh và thời gian phát hành. Chọn Xem để phát video ngay trong GMusic.",
+      "Bấm nút Thư viện để trở về danh sách chính khi đang xem playlist hoặc quay lại từ trang khác.",
+      "Thư viện hiển thị hai nguồn Spotify và YouTube Music riêng, cho xem danh sách bài trước khi sao chép.",
+      "Cập nhật vị trí Hộp thư, quét QR theo chiều thiết bị và gộp thao tác Cloud thành Đồng bộ ngay.",
+      "Windows thu ứng dụng vào khay khi bấm Đóng, tiếp tục phát nhạc và giải phóng bộ nhớ giao diện khi ẩn."
+    ],
+    "apkFileName": "GMusic-v2.20.1.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.20.1/GMusic-v2.20.1.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "33.1 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.20.1-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.20.1/GMusic-v2.20.1-Setup.exe",
+      "fileSizeInstaller": "113.4 MB",
+      "sha256Installer": "c0860c05f6c1e2f05e91642b9b403b2195aab8889d1b15435e022302939841cc",
+      "sha256": "c0860c05f6c1e2f05e91642b9b403b2195aab8889d1b15435e022302939841cc"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.20.0",
     "buildNumber": 23,
     "releaseTarget": "both",
@@ -26,7 +55,7 @@
       "sha256": "9211b8ef79500fc27cb46ba73ffacc34c33eef6ec3b8a332638c4bf2d2370568",
       "lanInstallerUrl": ""
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.19.0",
