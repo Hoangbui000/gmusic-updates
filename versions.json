@@ -1,5 +1,33 @@
 [
   {
+    "version": "2.19.0",
+    "buildNumber": 22,
+    "releaseTarget": "both",
+    "type": "minor",
+    "typeName": "Minor Update",
+    "title": "GMusic 2.19.0",
+    "releaseDate": "2026-12-11",
+    "releaseNotes": [
+      "Nhập playlist Spotify và YouTube Music từ Thư viện, hỗ trợ link công khai và đăng nhập dịch vụ khi playlist cần quyền truy cập.",
+      "Hiện ảnh bài hát khi đối chiếu và rút gọn mỗi bài còn tối đa bốn gợi ý. Nút Tìm thêm lựa chọn mở các gợi ý còn lại và cho tải thêm kết quả từ YouTube Music.",
+      "Sửa màn hình đen khi đăng nhập Spotify trên Android và giữ lại link nhập khi quay về GMusic.",
+      "Bổ sung chỉnh tên hiển thị, ảnh đại diện và các cải tiến đồng bộ thư viện, tải xuống và phát lại trên Android và Windows Desktop."
+    ],
+    "apkFileName": "GMusic-v2.19.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.19.0/GMusic-v2.19.0.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "18.8 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.19.0-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.19.0/GMusic-v2.19.0-Setup.exe",
+      "fileSizeInstaller": "112.9 MB",
+      "sha256Installer": "39ef4254ca3e74410457eff9f35a4a9d403bd508be7d9926729cca057e9c801d",
+      "sha256": "39ef4254ca3e74410457eff9f35a4a9d403bd508be7d9926729cca057e9c801d"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.17.2",
     "buildNumber": 17,
     "releaseTarget": "mobile",
@@ -16,7 +44,7 @@
     "lanDownloadUrl": "",
     "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
     "fileSize": "18.2 MB",
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.17.1",
