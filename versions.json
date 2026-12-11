@@ -1,5 +1,34 @@
 [
   {
+    "version": "2.20.0",
+    "buildNumber": 23,
+    "releaseTarget": "both",
+    "type": "minor",
+    "typeName": "Minor Update",
+    "title": "GMusic 2.20.0",
+    "releaseDate": "2026-12-11",
+    "releaseNotes": [
+      "Gửi báo lỗi và góp ý ngay trong ứng dụng. Hộp thư GMusic nhận xác nhận, phản hồi của admin, thông báo cập nhật và video từ kênh theo dõi.",
+      "Hộp thư quản trị có Thư đến, Thư đã gửi và soạn nháp phản hồi. GMusic System được bảo vệ, admin có thể cấp vai trò và cập nhật email thành viên.",
+      "Tìm video bằng giọng nói và QR, thêm Xem sau, lưu tiến độ xem, tự dọn lịch sử và tải thêm video liên quan khi cuộn.",
+      "Cải thiện phát video, đồng bộ phòng Cùng xem và Cùng nghe, chọn nhiều playlist cùng lúc và tách hai chiều đồng bộ Cloud."
+    ],
+    "apkFileName": "GMusic-v2.20.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.20.0/GMusic-v2.20.0.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "34.9 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.20.0-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.20.0/GMusic-v2.20.0-Setup.exe",
+      "fileSizeInstaller": "113.3 MB",
+      "sha256Installer": "9211b8ef79500fc27cb46ba73ffacc34c33eef6ec3b8a332638c4bf2d2370568",
+      "sha256": "9211b8ef79500fc27cb46ba73ffacc34c33eef6ec3b8a332638c4bf2d2370568",
+      "lanInstallerUrl": ""
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.19.0",
     "buildNumber": 22,
     "releaseTarget": "both",
@@ -25,7 +54,7 @@
       "sha256Installer": "63dfe727a6a56f3753ce7086fb70a583bf29d33968723eea5b8acaeabf06380b",
       "sha256": "63dfe727a6a56f3753ce7086fb70a583bf29d33968723eea5b8acaeabf06380b"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.17.2",
