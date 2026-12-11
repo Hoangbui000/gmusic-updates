@@ -1,5 +1,32 @@
 [
   {
+    "version": "2.20.2",
+    "buildNumber": 25,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.20.2",
+    "releaseDate": "2026-12-11",
+    "releaseNotes": [
+      "Sửa tab YouTube Music hiện trống khi tài khoản đã có playlist. Hiển thị các playlist đã lưu, playlist riêng và Nhạc đã thích từ thư viện của kênh đang kết nối.",
+      "Trên Android, có thể kết nối lại YouTube Music trong Thư viện nếu phiên đăng nhập hết hạn.",
+      "Nhấn giữ, mở menu ba chấm hoặc xem chi tiết playlist YouTube Music để sao chép vào danh sách phát cục bộ và đặt tên bản sao."
+    ],
+    "apkFileName": "GMusic-v2.20.2.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.20.2/GMusic-v2.20.2.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "33.1 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.20.2-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.20.2/GMusic-v2.20.2-Setup.exe",
+      "fileSizeInstaller": "113.4 MB",
+      "sha256Installer": "f3cd6f95a49b4cc8f8f4b3098e630b769c51c5ff3a132dff2ec065e3e497d7d4",
+      "sha256": "f3cd6f95a49b4cc8f8f4b3098e630b769c51c5ff3a132dff2ec065e3e497d7d4"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.20.1",
     "buildNumber": 24,
     "releaseTarget": "both",
@@ -26,7 +53,7 @@
       "sha256Installer": "c0860c05f6c1e2f05e91642b9b403b2195aab8889d1b15435e022302939841cc",
       "sha256": "c0860c05f6c1e2f05e91642b9b403b2195aab8889d1b15435e022302939841cc"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.20.0",
