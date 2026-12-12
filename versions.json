@@ -1,5 +1,35 @@
 [
   {
+    "version": "2.20.4",
+    "buildNumber": 27,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.20.4",
+    "releaseDate": "2026-12-12",
+    "releaseNotes": [
+      "Đổi ảnh bìa playlist từ ảnh thiết bị hoặc tạo thông minh từ tên, mô tả và bài hát. Có thể dùng lại ảnh AI đã lưu trong 5 lượt của mỗi playlist.",
+      "Tạo thư mục trong Thư viện. Nhấn giữ playlist hoặc mở menu ba chấm để đổi tên, chuyển thư mục, tải xuống, chia sẻ và quản lý quyền xem.",
+      "Xem playlist công khai trên hồ sơ người nghe. Playlist riêng tư hỗ trợ chia sẻ bản sao qua liên kết, còn lời mời cộng tác có thể thu hồi.",
+      "Hòm thư có thẻ riêng và chấm đỏ cho thư chưa đọc. Các nút trong thư viện, chi tiết playlist và trình phát thích ứng tốt hơn với màn hình hẹp và cỡ chữ lớn.",
+      "Có thể tải ảnh bìa từ thiết bị. Tạo ảnh thông minh sẽ hoạt động sau khi máy chủ GMusic được cấu hình khóa tạo ảnh."
+    ],
+    "apkFileName": "GMusic-v2.20.4.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.20.4/GMusic-v2.20.4.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "33.2 MB",
+    "sha256": "14f4d6d2ea133ce325aea9638d986370a1e5ef9dd69b1c887262f97b8541912a",
+    "desktop": {
+      "installerFileName": "GMusic-v2.20.4-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.20.4/GMusic-v2.20.4-Setup.exe",
+      "fileSizeInstaller": "160.8 MB",
+      "sha256Installer": "753e8ec1c3ecbd772ebc00f69ce590913bf4c10f5f41b9989f469d56c1676c9c",
+      "sha256": "753e8ec1c3ecbd772ebc00f69ce590913bf4c10f5f41b9989f469d56c1676c9c"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.20.3",
     "buildNumber": 26,
     "releaseTarget": "both",
@@ -24,7 +54,7 @@
       "sha256Installer": "081723899eb2880b048cd6dda98804ec33dc12687ced47424bf504dba49aa878",
       "sha256": "081723899eb2880b048cd6dda98804ec33dc12687ced47424bf504dba49aa878"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.20.2",
