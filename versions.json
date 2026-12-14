@@ -1,5 +1,33 @@
 [
   {
+    "version": "2.23.1",
+    "buildNumber": 30,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.23.1 — Bộ tính năng mới toàn diện",
+    "releaseDate": "2026-12-14",
+    "releaseNotes": [
+      "1. Triển khai Đợt 3 & Phát hành GMusic 2.23.1 (build 30) — Blend & Bạn bè đang nghe, Jam Upvote/Reactions, AI Smart DJ & LAN Web Remote",
+      "2. Triển khai Đợt 2 tính năng mới — AutoEQ theo thiết bị, Lời bài hát nổi Desktop Click-through, GMusic Recap & Smart Playlists",
+      "3. Trả lời tin nhắn khi nhấn giữ/vuốt, khóa ảnh bìa Nhạc đã thích & bình luận trên mọi bài hát",
+      "4. Triển khai Đợt 1 tính năng mới — Chuẩn hóa âm lượng LUFS/ReplayGain, Sleep Timer Fade-out, Lyric Quote Card & Android Widgets / Quick Tile"
+    ],
+    "apkFileName": "GMusic-v2.23.1.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.1/GMusic-v2.23.1.apk",
+    "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.23.1.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "43.5 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.23.1-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.1/GMusic-v2.23.1-Setup.exe",
+      "fileSizeInstaller": "115.3 MB",
+      "sha256Installer": "c7a3e1d9ee664acf369ed660f71c3a3515e2de7bfb111fa4898de8fa13546dc7",
+      "sha256": "c7a3e1d9ee664acf369ed660f71c3a3515e2de7bfb111fa4898de8fa13546dc7"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.22.6",
     "buildNumber": 29,
     "releaseTarget": "both",
@@ -25,7 +53,7 @@
       "sha256Installer": "961652ab805059b29dbc7a42279ff52ec09effffb30eee0e1987ec87cbc5a34d",
       "sha256": "961652ab805059b29dbc7a42279ff52ec09effffb30eee0e1987ec87cbc5a34d"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.22.5",
