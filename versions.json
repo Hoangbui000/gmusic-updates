@@ -1,5 +1,33 @@
 [
   {
+    "version": "2.22.5",
+    "buildNumber": 28,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.22.5",
+    "releaseDate": "2026-12-14",
+    "releaseNotes": [
+      "1. Hoàn thiện đa ngôn ngữ, nâng cấp Tải xuống, Hòm thư, Hồ sơ, Playlist trùng bài & phát hành GMusic 2.22.5",
+      "2. Khắc phục hàng loạt lỗi tiềm ẩn về đồng bộ, phát nhạc/video, tải xuống, giao diện, Desktop, Rust & bảo mật Backend",
+      "3. Gợi ý tìm kiếm trực tiếp Trang chủ, bình luận bài hát & sửa lỗi trình phát video",
+      "4. Phát hành GMusic 2.20.4 (build 27) cho Android và Windows"
+    ],
+    "apkFileName": "GMusic-v2.22.5.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.22.5/GMusic-v2.22.5.apk",
+    "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.22.5.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "34.3 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.22.5-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.22.5/GMusic-v2.22.5-Setup.exe",
+      "fileSizeInstaller": "114.2 MB",
+      "sha256Installer": "d6a35d886dfa579db994c0866ad93cf6d6ed9e7bf2425abee740b77185a1d3dc",
+      "sha256": "d6a35d886dfa579db994c0866ad93cf6d6ed9e7bf2425abee740b77185a1d3dc"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.20.4",
     "buildNumber": 27,
     "releaseTarget": "both",
@@ -27,7 +55,7 @@
       "sha256Installer": "753e8ec1c3ecbd772ebc00f69ce590913bf4c10f5f41b9989f469d56c1676c9c",
       "sha256": "753e8ec1c3ecbd772ebc00f69ce590913bf4c10f5f41b9989f469d56c1676c9c"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.20.3",
