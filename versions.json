@@ -1,5 +1,33 @@
 [
   {
+    "version": "2.23.3",
+    "buildNumber": 32,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.23.3 — Chế độ Karaoke (Tách giọng hát thời gian thực)",
+    "releaseDate": "2026-12-15",
+    "releaseNotes": [
+      "Chế độ Karaoke với bộ tách giọng hát thời gian thực (Mid-Side + Linkwitz-Riley bậc 4) trong Rust DSP",
+      "Sân khấu Karaoke toàn màn hình với lời chạy chữ theo âm tiết/dòng và đếm nhịp vào câu",
+      "Điều khiển trực tiếp mức tách giọng (0%-100%), đổi tông (-6..+6 bán cung) và vang phòng",
+      "Hỗ trợ đồng bộ trên cả Android và Windows Desktop"
+    ],
+    "apkFileName": "GMusic-v2.23.3.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.3/GMusic-v2.23.3.apk",
+    "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.23.3.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "58.3 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.23.3-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.3/GMusic-v2.23.3-Setup.exe",
+      "fileSizeInstaller": "115.5 MB",
+      "sha256Installer": "b9574a3e1a0c016d2e403397d2c4ddaf4f7ab74c88228e231db2a32a994c0f0f",
+      "sha256": "b9574a3e1a0c016d2e403397d2c4ddaf4f7ab74c88228e231db2a32a994c0f0f"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.23.2",
     "buildNumber": 31,
     "releaseTarget": "both",
@@ -25,7 +53,7 @@
       "sha256Installer": "9f657f4154daca7c7813a1f05c1d2233a7a708a929708df9cf9bb1c79b637819",
       "sha256": "9f657f4154daca7c7813a1f05c1d2233a7a708a929708df9cf9bb1c79b637819"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.23.1",
