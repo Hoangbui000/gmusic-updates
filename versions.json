@@ -1,5 +1,34 @@
 [
   {
+    "version": "2.23.4",
+    "buildNumber": 33,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.23.4 — Karaoke STFT, Beat YouTube & Tối ưu giao diện",
+    "releaseDate": "2026-12-16",
+    "releaseNotes": [
+      "Nâng cấp bộ tách giọng Karaoke sang STFT phổ tần số (105 Hz – 11.5 kHz, hỗ trợ loa mono)",
+      "Tự tìm & phát bản Beat/Instrumental YouTube Music kèm nút chỉnh Lệch lời (±0.5s)",
+      "Hiển thị thông báo Chưa tìm thấy lời bài hát khi bài chưa có lời",
+      "Tối ưu giao diện Chế độ lái xe cho màn hình ngang & dọc",
+      "Hoán đổi Chia sẻ liên kết & Không thích trong menu 3 chấm và tinh gọn thanh tiện ích trình phát"
+    ],
+    "apkFileName": "GMusic-v2.23.4.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.4/GMusic-v2.23.4.apk",
+    "lanDownloadUrl": "http://192.168.1.10:8080/downloads/GMusic-v2.23.4.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "20.0 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.23.4-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.4/GMusic-v2.23.4-Setup.exe",
+      "fileSizeInstaller": "115.6 MB",
+      "sha256Installer": "61cd1ade4706ec0cfa3d7027be76f75c644872becfd51fb50c784f2c073d4fca",
+      "sha256": "61cd1ade4706ec0cfa3d7027be76f75c644872becfd51fb50c784f2c073d4fca"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.23.3",
     "buildNumber": 32,
     "releaseTarget": "both",
@@ -25,7 +54,7 @@
       "sha256Installer": "b9574a3e1a0c016d2e403397d2c4ddaf4f7ab74c88228e231db2a32a994c0f0f",
       "sha256": "b9574a3e1a0c016d2e403397d2c4ddaf4f7ab74c88228e231db2a32a994c0f0f"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.23.2",
