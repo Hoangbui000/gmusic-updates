@@ -1,5 +1,33 @@
 [
   {
+    "version": "2.23.6",
+    "buildNumber": 35,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "Cập nhật GMusic: Chế độ Tập trung (Pomodoro & lọc tiếng thông báo), Thanh cuộn nhanh Playlist & Sắp xếp lại nút trình phát",
+    "releaseDate": "2026-12-16",
+    "releaseNotes": [
+      "1. Chế độ Tập trung (Pomodoro & lọc tiếng thông báo), Thanh cuộn nhanh Playlist & Sắp xếp lại nút trình phát",
+      "2. Giảm mạnh mức chiếm dụng RAM Windows Desktop khi thu vào khay hệ thống & thêm chế độ nút Đóng (X)",
+      "3. Sửa lỗi treo bộ giải JS khiến bản Windows Desktop không phát được âm thanh",
+      "4. Tinh chỉnh giao diện Trình phát, Lời bài hát, Menu 3 chấm & Chế độ lái xe"
+    ],
+    "apkFileName": "GMusic-v2.23.6.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.6/GMusic-v2.23.6.apk",
+    "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.23.6.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "43.8 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.23.6-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.6/GMusic-v2.23.6-Setup.exe",
+      "fileSizeInstaller": "115.7 MB",
+      "sha256Installer": "d56e00d96054d3b40ff2cd885b6e3465d612cdaaf1eaedfb1ae0d3dec11f5adb",
+      "sha256": "d56e00d96054d3b40ff2cd885b6e3465d612cdaaf1eaedfb1ae0d3dec11f5adb"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.23.5",
     "buildNumber": 34,
     "releaseTarget": "both",
@@ -25,7 +53,7 @@
       "sha256Installer": "f3b44200b9517844ffc6cc679683515dd4f4533f549398f789a7b64b3eff549f",
       "sha256": "f3b44200b9517844ffc6cc679683515dd4f4533f549398f789a7b64b3eff549f"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.23.4",
