@@ -1,5 +1,33 @@
 [
   {
+    "version": "2.23.5",
+    "buildNumber": 34,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.23.5 — Sửa lỗi phát nhạc Desktop, tối ưu RAM khay & nút Đóng (X)",
+    "releaseDate": "2026-12-16",
+    "releaseNotes": [
+      "Sửa lỗi treo bộ giải JS khiến Windows Desktop không phát được nhạc trực tuyến (chỉ lấy sts cho feed và thêm timeout QuickJS/solver)",
+      "Hủy hoàn toàn cửa sổ đồ họa Compose/Skia khi thu gọn vào khay hệ thống, dừng WASAPI khi tạm dừng và trả Working Set về Windows (~17-40 MB RAM)",
+      "Giữ Windows SMTC & phím media chạy ổn định qua cửa sổ ẩn không kẹt icon trên thanh Taskbar",
+      "Thêm cài đặt Hành động khi bấm nút Đóng (X): Luôn thu vào khay, Thu khay khi đang phát hoặc Thoát hẳn (0 MB)"
+    ],
+    "apkFileName": "GMusic-v2.23.5.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.5/GMusic-v2.23.5.apk",
+    "lanDownloadUrl": "http://192.168.1.3:8080/downloads/GMusic-v2.23.5.apk",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "20.0 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.23.5-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.5/GMusic-v2.23.5-Setup.exe",
+      "fileSizeInstaller": "115.6 MB",
+      "sha256Installer": "f3b44200b9517844ffc6cc679683515dd4f4533f549398f789a7b64b3eff549f",
+      "sha256": "f3b44200b9517844ffc6cc679683515dd4f4533f549398f789a7b64b3eff549f"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.23.4",
     "buildNumber": 33,
     "releaseTarget": "both",
@@ -26,7 +54,7 @@
       "sha256Installer": "61cd1ade4706ec0cfa3d7027be76f75c644872becfd51fb50c784f2c073d4fca",
       "sha256": "61cd1ade4706ec0cfa3d7027be76f75c644872becfd51fb50c784f2c073d4fca"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.23.3",
