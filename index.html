@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GMusic Update Portal</title>
-  <link rel="stylesheet" href="styles.css">
+  <title>GMusic – Tải và cập nhật</title>
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <div class="shell">
@@ -13,27 +13,29 @@
         <div class="logo-dot">GM</div>
         <div>
           <div class="brand-name">GMusic</div>
-          <div class="brand-sub">Update Portal &amp; Release Archive</div>
+          <div class="brand-sub">Tải và cập nhật</div>
         </div>
       </div>
-      <div class="topbar-actions">
-        <input id="search-input" class="search-input" type="search" placeholder="Tìm phiên bản / changelog...">
-        <a href="#install-guide" class="btn btn-ghost">Hướng dẫn</a>
-      </div>
+      <a href="#install-guide" class="btn btn-ghost">Hướng dẫn</a>
     </header>
 
     <section class="hero-card" id="latest-card">
-      <div class="hero-badges">
+      <div class="hero-badges hidden">
         <span class="pill pill-accent">PHIÊN BẢN MỚI NHẤT</span>
         <span class="pill" id="latest-type">Release</span>
         <span class="pill" id="latest-date">-</span>
         <span class="pill" id="latest-size">-</span>
       </div>
-      <h1 id="latest-title">GMusic v0.1.0</h1>
-      <p id="latest-desc" class="muted">Đang tải thông tin phiên bản...</p>
-      <ul id="latest-notes" class="notes-list"></ul>
+      <h1 id="latest-title" aria-live="polite">Đang tải phiên bản mới nhất…</h1>
+      <p class="intro">GMusic là ứng dụng nghe nhạc trên Android và Windows. Bạn có thể tạo danh sách phát, hát theo lời bài hát và tải nhạc để nghe khi không có mạng.</p>
+      <details id="release-details" hidden>
+        <summary><span class="expand">Xem thêm</span><span class="collapse">Thu gọn</span></summary>
+        <h2>Có gì mới?</h2>
+        <p id="latest-desc"></p>
+        <ul id="latest-notes" class="notes-list"></ul>
+      </details>
 
-      <div class="cta-row">
+      <div class="cta-row hidden">
         <a id="download-apk-btn" href="download-latest" download="GMusic-latest.apk" class="btn btn-primary">
           Download for Mobile
         </a>
@@ -47,23 +49,9 @@
           Sao chép link OTA
         </button>
       </div>
-      <p class="muted" style="margin-top: 10px; font-size: 13px;">
-        <strong>Lần đầu dùng GMusic?</strong> Tải bản cài đặt bằng nút <em>Download for Mobile</em> hoặc <em>Download for Desktop</em>.
-        <strong>Đã cài từ trước?</strong> Chỉ cần mở app GMusic để cập nhật OTA trực tiếp — không cần tải lại từ web.
+      <p class="muted update-hint">
+        Đã cài GMusic? Mở ứng dụng và chọn <strong>Kiểm tra cập nhật</strong> để xem chi tiết các thay đổi và cập nhật trực tiếp.
       </p>
-    </section>
-
-    <section class="catalog-section">
-      <div class="section-head">
-        <h2>Lịch sử phát hành</h2>
-        <div class="filter-row">
-          <button class="filter-btn active" data-filter="all" type="button">Tất cả</button>
-          <button class="filter-btn" data-filter="major" type="button">Major</button>
-          <button class="filter-btn" data-filter="minor" type="button">Minor</button>
-          <button class="filter-btn" data-filter="patch" type="button">Patch</button>
-        </div>
-      </div>
-      <div id="versions-grid" class="versions-grid"></div>
     </section>
 
     <section class="guide-section" id="install-guide">
@@ -102,6 +90,6 @@
   </div>
 
   <div id="toast" class="toast hidden"></div>
-  <script src="app.js?v=2"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
