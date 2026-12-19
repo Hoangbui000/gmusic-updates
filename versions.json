@@ -1,5 +1,35 @@
 [
   {
+    "version": "2.23.10",
+    "buildNumber": 37,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.23.10 — Sửa lỗi phát lại nhạc và video trên Android và Windows",
+    "releaseDate": "2026-12-19",
+    "releaseNotes": [
+      "Phát lại bài hát và podcast M4A đã tải từ đầu sau khi hết bài, kể cả khi bật lặp.",
+      "Giữ đúng bài và vị trí nghe khi chuyển thiết bị với hàng chờ dài. Máy nguồn tiếp tục phát trong lúc chờ máy đích xác nhận.",
+      "Trên Windows, gõ trong ô tìm kiếm không còn làm tắt tiếng, tạm dừng hoặc tua nhạc và video.",
+      "Trên Windows, video HLS có thông tin độ phân giải sẽ dùng mức chất lượng đã chọn. Khi đổi mức, video giữ vị trí, tốc độ và trạng thái tạm dừng.",
+      "Trên Windows, sửa lỗi hủy nhầm lượt tải và thêm bước xác nhận trước khi xóa bản tải xuống.",
+      "Trên Android, chuyển sang bản ký phát hành và hỗ trợ cài đè từ GMusic 2.23.9. Hãy cài bản mới trực tiếp để giữ dữ liệu."
+    ],
+    "apkFileName": "GMusic-v2.23.10.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.10/GMusic-v2.23.10.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "20.1 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.23.10-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.10/GMusic-v2.23.10-Setup.exe",
+      "fileSizeInstaller": "115.8 MB",
+      "sha256Installer": "240f1a2c3c56f957f6053d04cd6f2c8831bd860064b9f8029b005abe64da1ba2",
+      "sha256": "240f1a2c3c56f957f6053d04cd6f2c8831bd860064b9f8029b005abe64da1ba2"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.23.9",
     "buildNumber": 36,
     "releaseTarget": "both",
@@ -24,7 +54,7 @@
       "sha256Installer": "95bc394f8ad4f2cbf0c7322e0cf5a5750603f756998370168d8dde7fda2845b5",
       "sha256": "95bc394f8ad4f2cbf0c7322e0cf5a5750603f756998370168d8dde7fda2845b5"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.23.6",
