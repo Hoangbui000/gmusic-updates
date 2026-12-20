@@ -1,5 +1,33 @@
 [
   {
+    "version": "2.23.11",
+    "buildNumber": 38,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.23.11 — Hàng đợi playlist và âm lượng video trên Android và Windows",
+    "releaseDate": "2026-12-20",
+    "releaseNotes": [
+      "Bấm một bài trong playlist để phát từ bài đó, sau đó nghe các bài phía trước ở cuối hàng đợi. Playlist gốc giữ nguyên thứ tự.",
+      "Chỉnh âm lượng video bằng thanh trượt cạnh thanh tua. Tắt và bật tiếng để trở lại mức âm lượng trước đó.",
+      "Hỗ trợ thêm độ phân giải video dọc và nguồn âm thanh. Khi gặp lỗi, trình phát thử nguồn khác hoặc làm mới liên kết một lần và giữ vị trí đang xem.",
+      "Bản này cũng cập nhật công cụ âm thanh, tua theo lời, bộ lọc tìm kiếm, phòng Cùng nghe và các chế độ mini player trên Windows."
+    ],
+    "apkFileName": "GMusic-v2.23.11.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.11/GMusic-v2.23.11.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "20.1 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.23.11-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.11/GMusic-v2.23.11-Setup.exe",
+      "fileSizeInstaller": "115.9 MB",
+      "sha256Installer": "9d3456f1f043cf5306e16442425670624e4bd3ae55c68addfa752aa61719b84e",
+      "sha256": "9d3456f1f043cf5306e16442425670624e4bd3ae55c68addfa752aa61719b84e"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.23.10",
     "buildNumber": 37,
     "releaseTarget": "both",
@@ -27,7 +55,7 @@
       "sha256Installer": "240f1a2c3c56f957f6053d04cd6f2c8831bd860064b9f8029b005abe64da1ba2",
       "sha256": "240f1a2c3c56f957f6053d04cd6f2c8831bd860064b9f8029b005abe64da1ba2"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.23.9",
