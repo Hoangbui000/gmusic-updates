@@ -1,5 +1,32 @@
 [
   {
+    "version": "2.23.12",
+    "buildNumber": 39,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.23.12 — Sửa video màn hình đen trên Windows và thu gọn thanh điều khiển",
+    "releaseDate": "2026-12-20",
+    "releaseNotes": [
+      "Khắc phục tình trạng video có tiếng nhưng màn hình đen trên Windows, kể cả khi chuyển video sau lúc thu nhỏ.",
+      "Thanh tiến độ mini player trên Windows di chuyển đều theo tốc độ phát, dừng khi tạm dừng hoặc tải dữ liệu.",
+      "Trên Android và Windows, thay vạch kéo dài bằng nút tròn nhỏ trên thanh tua và thanh âm lượng."
+    ],
+    "apkFileName": "GMusic-v2.23.12.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.12/GMusic-v2.23.12.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "20.1 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.23.12-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.23.12/GMusic-v2.23.12-Setup.exe",
+      "fileSizeInstaller": "115.9 MB",
+      "sha256Installer": "20cb4fe3dff2e78bfd851b25967d954ff1cd6e7b4b5c2608ca09704d0f5b2d13",
+      "sha256": "20cb4fe3dff2e78bfd851b25967d954ff1cd6e7b4b5c2608ca09704d0f5b2d13"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.23.11",
     "buildNumber": 38,
     "releaseTarget": "both",
@@ -25,7 +52,7 @@
       "sha256Installer": "9d3456f1f043cf5306e16442425670624e4bd3ae55c68addfa752aa61719b84e",
       "sha256": "9d3456f1f043cf5306e16442425670624e4bd3ae55c68addfa752aa61719b84e"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.23.10",
