@@ -1,5 +1,25 @@
 [
   {
+    "version": "2.24.2",
+    "buildNumber": 42,
+    "releaseTarget": "mobile",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.24.2 — Widget lời bài hát 4×2 và 5×2",
+    "releaseDate": "2026-12-22",
+    "releaseNotes": [
+      "Widget lời bài hát 5×2 giữ đủ chiều ngang 5 ô và thu gọn phần lời theo nội dung.",
+      "Thêm mẫu 4×2 Lời bài hát với cùng tính năng. Mẫu 4×2 Ba bài tiếp theo vẫn có trong mục Thêm widget GMusic.",
+      "Trên hai mẫu lời, nhấn nút danh sách bên trái nút xáo bài để xem tối đa 5 bài kế tiếp kèm ảnh bìa, tên bài và nghệ sĩ ngay trên màn hình chính."
+    ],
+    "apkFileName": "GMusic-v2.24.2.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.2/GMusic-v2.24.2.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "20.1 MB",
+    "isLatest": true
+  },
+  {
     "version": "2.24.1",
     "buildNumber": 41,
     "releaseTarget": "mobile",
@@ -17,7 +37,7 @@
     "lanDownloadUrl": "",
     "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
     "fileSize": "20.1 MB",
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.24.0",
