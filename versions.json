@@ -1,5 +1,25 @@
 [
   {
+    "version": "2.24.3",
+    "buildNumber": 43,
+    "releaseTarget": "mobile",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.24.3 — Widget lời 5×1 và chọn bài ngay từ màn hình chính",
+    "releaseDate": "2026-12-22",
+    "releaseNotes": [
+      "Thu gọn mẫu lời 5×2 thành 5×1, giữ nguyên mẫu lời 4×2. Nếu màn hình chính vẫn giữ hai hàng, thu chiều cao widget hoặc ghim lại mẫu 5×1.",
+      "Tên bài dài tự cuộn từ phải sang trái. Trong bảng nổi, nhấn giữ để tạm dừng cuộn rồi thả để tiếp tục. Nếu MIUI dừng cuộn khi chỉnh widget, mở và đóng bảng nổi để chạy lại.",
+      "Chạm một trong năm bài kế tiếp để phát ngay tại vị trí đó và tự đóng bảng nổi."
+    ],
+    "apkFileName": "GMusic-v2.24.3.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.3/GMusic-v2.24.3.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "20.2 MB",
+    "isLatest": true
+  },
+  {
     "version": "2.24.2",
     "buildNumber": 42,
     "releaseTarget": "mobile",
@@ -17,7 +37,7 @@
     "lanDownloadUrl": "",
     "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
     "fileSize": "20.1 MB",
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.24.1",
