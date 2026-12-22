@@ -26,7 +26,8 @@ async function loadPortal() {
     }
   } catch (_) {}
 
-  renderHero(versions.find(v => v.isLatest) || versions[0]);
+  const latest = versions.find(v => v?.isLatest) || versions[0];
+  renderHero(latest, versions);
 }
 
 function resolveManifestUrl() {
@@ -41,7 +42,7 @@ function buildDeepLink(release) {
   return `gmusic://update?${params.toString()}`;
 }
 
-function renderHero(latest) {
+function renderHero(latest, versions) {
   const titleEl = document.getElementById('latest-title');
   if (!latest) {
     titleEl.textContent = 'Chưa tải được phiên bản mới nhất. Vui lòng thử lại sau.';
@@ -65,19 +66,25 @@ function renderHero(latest) {
   document.getElementById('release-details').hidden = !latest.title && !notes.length;
 
   document.getElementById('open-app-btn').href = buildDeepLink(latest);
+  const releases = [latest, ...versions];
+  const mobile = releases.find(v => v && v.releaseTarget !== 'desktop' &&
+    (v.downloadUrl || v.lanDownloadUrl || v.apkFileName));
   const dlBtn = document.getElementById('download-apk-btn');
-  if (latest.releaseTarget === 'desktop' || !(latest.downloadUrl || latest.lanDownloadUrl || latest.apkFileName)) {
+  if (!mobile) {
     dlBtn.classList.add('hidden');
   } else {
-    const apkFile = latest.apkFileName || `GMusic-v${latest.version}.apk`;
+    const apkFile = mobile.apkFileName || `GMusic-v${mobile.version}.apk`;
     const localHref = apkFile === 'GMusic-latest.apk' ? 'download-latest' : `downloads/${encodeURIComponent(apkFile)}`;
-    dlBtn.href = latest.downloadUrl || latest.lanDownloadUrl || localHref;
+    dlBtn.href = mobile.downloadUrl || mobile.lanDownloadUrl || localHref;
+    dlBtn.textContent = `Tải Android v${mobile.version}`;
     dlBtn.setAttribute('download', apkFile);
   }
 
-  const desktop = latest.desktop;
-  if (desktop && (desktop.installerUrl || desktop.lanInstallerUrl)) {
+  const windows = releases.find(v => v?.desktop?.installerUrl || v?.desktop?.lanInstallerUrl);
+  if (windows) {
+    const desktop = windows.desktop;
     const winBtn = document.getElementById('download-win-btn');
+    winBtn.textContent = `Tải Windows v${windows.version}`;
     winBtn.href = desktop.installerUrl || desktop.lanInstallerUrl;
     winBtn.title = desktop.fileSizeInstaller ? `${desktop.installerFileName || 'Setup.exe'} (${desktop.fileSizeInstaller})` : '';
     if (desktop.installerFileName) winBtn.setAttribute('download', desktop.installerFileName);
