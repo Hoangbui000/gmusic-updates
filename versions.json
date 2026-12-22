@@ -1,5 +1,32 @@
 [
   {
+    "version": "2.24.0",
+    "buildNumber": 40,
+    "releaseTarget": "both",
+    "type": "minor",
+    "typeName": "Minor Update",
+    "title": "GMusic 2.24.0 — Widget Android và cải tiến trình phát video",
+    "releaseDate": "2026-12-22",
+    "releaseNotes": [
+      "Android có thêm widget Trình phát 4×2 với ảnh bìa, tên bài, nghệ sĩ, các nút chuyển bài, phát, tạm dừng và yêu thích. Mở menu bên và chọn Thêm widget GMusic để ghim lên màn hình chính.",
+      "Android và Windows hạn chế tải lại khi đổi chất lượng video liên tiếp, giữ vị trí xem và trạng thái tạm dừng.",
+      "Windows giữ độ nét theo nguồn trong giới hạn 1080p ở cả chế độ cửa sổ và toàn màn hình. Giữ Ctrl và lăn chuột trên video để thu phóng từ 100% đến 300%."
+    ],
+    "apkFileName": "GMusic-v2.24.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.0/GMusic-v2.24.0.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "20.1 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.24.0-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.0/GMusic-v2.24.0-Setup.exe",
+      "fileSizeInstaller": "115.9 MB",
+      "sha256Installer": "078504e1c1a224c69937b4341f1b0f3a4082e1d8fb29831463512e10594f7e5b",
+      "sha256": "078504e1c1a224c69937b4341f1b0f3a4082e1d8fb29831463512e10594f7e5b"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.23.12",
     "buildNumber": 39,
     "releaseTarget": "both",
@@ -24,7 +51,7 @@
       "sha256Installer": "20cb4fe3dff2e78bfd851b25967d954ff1cd6e7b4b5c2608ca09704d0f5b2d13",
       "sha256": "20cb4fe3dff2e78bfd851b25967d954ff1cd6e7b4b5c2608ca09704d0f5b2d13"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.23.11",
