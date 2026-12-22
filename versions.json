@@ -1,5 +1,24 @@
 [
   {
+    "version": "2.24.4",
+    "buildNumber": 44,
+    "releaseTarget": "mobile",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.24.4 — Tự cuộn tên bài trong trình phát và trên widget",
+    "releaseDate": "2026-12-22",
+    "releaseNotes": [
+      "Tên bài quá dài tự cuộn từ phải sang trái trong trình phát chính, thanh phát thu nhỏ và dòng bài đang phát. Tên vừa khung vẫn đứng yên.",
+      "Widget tự chạy lại phần tên bài sau khi thả tay, không cần mở bảng nổi."
+    ],
+    "apkFileName": "GMusic-v2.24.4.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.4/GMusic-v2.24.4.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "20.2 MB",
+    "isLatest": true
+  },
+  {
     "version": "2.24.3",
     "buildNumber": 43,
     "releaseTarget": "mobile",
@@ -17,7 +36,7 @@
     "lanDownloadUrl": "",
     "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
     "fileSize": "20.2 MB",
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.24.2",
