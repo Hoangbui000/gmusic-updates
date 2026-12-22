@@ -1,5 +1,34 @@
 [
   {
+    "version": "2.24.5",
+    "buildNumber": 45,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.24.5 — Sửa hàng đợi, Pomodoro và cập nhật đa nền tảng",
+    "releaseDate": "2026-12-22",
+    "releaseNotes": [
+      "Nút Lùi bỏ qua bài không nghe được khi mất mạng và bài không thích theo cài đặt.",
+      "Giữ phiên Pomodoro khi cài đặt thay đổi và khôi phục bộ lọc thông báo khi hết giờ.",
+      "Android giảm tải widget với tên bài quá dài và cải thiện tương thích của ô nhận diện nhạc.",
+      "Windows tự cuộn tên bài dài trong trình phát. Nhấn giữ để dừng, thả để tiếp tục.",
+      "Chọn gói cập nhật phù hợp khi Android và Windows phát hành khác phiên bản."
+    ],
+    "apkFileName": "GMusic-v2.24.5.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.5/GMusic-v2.24.5.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "20.2 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.24.5-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.5/GMusic-v2.24.5-Setup.exe",
+      "fileSizeInstaller": "115.9 MB",
+      "sha256Installer": "c10ae76390a7f1280eebb1620b64885e127ad9ea5e20bd5acc1336e435d6ea79",
+      "sha256": "c10ae76390a7f1280eebb1620b64885e127ad9ea5e20bd5acc1336e435d6ea79"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.24.4",
     "buildNumber": 44,
     "releaseTarget": "mobile",
@@ -16,7 +45,7 @@
     "lanDownloadUrl": "",
     "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
     "fileSize": "20.2 MB",
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.24.3",
