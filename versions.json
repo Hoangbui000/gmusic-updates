@@ -1,5 +1,32 @@
 [
   {
+    "version": "2.24.6",
+    "buildNumber": 46,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.24.6 — Hình trong hình khi chuyển tab trên Windows",
+    "releaseDate": "2026-12-22",
+    "releaseNotes": [
+      "Windows chuyển video sang cửa sổ nổi khi rời tab Video, giữ nguyên vị trí và trạng thái phát hoặc tạm dừng.",
+      "Thanh nhạc trên Windows dùng trọn chiều rộng. Có thể mở rộng video lại từ cửa sổ nổi.",
+      "Android đồng bộ số phiên bản, giữ nguyên giao diện và cách phát video."
+    ],
+    "apkFileName": "GMusic-v2.24.6.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.6/GMusic-v2.24.6.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "20.2 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.24.6-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.6/GMusic-v2.24.6-Setup.exe",
+      "fileSizeInstaller": "115.9 MB",
+      "sha256Installer": "9ababcb51fdfa6f1e017575c037fe8f91e8bb4f0cddd7890f09801fd8579fac7",
+      "sha256": "9ababcb51fdfa6f1e017575c037fe8f91e8bb4f0cddd7890f09801fd8579fac7"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.24.5",
     "buildNumber": 45,
     "releaseTarget": "both",
@@ -26,7 +53,7 @@
       "sha256Installer": "c10ae76390a7f1280eebb1620b64885e127ad9ea5e20bd5acc1336e435d6ea79",
       "sha256": "c10ae76390a7f1280eebb1620b64885e127ad9ea5e20bd5acc1336e435d6ea79"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.24.4",
