@@ -1,5 +1,25 @@
 [
   {
+    "version": "2.24.1",
+    "buildNumber": 41,
+    "releaseTarget": "mobile",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.24.1 — Xáo bài, hàng đợi và lời bài hát trên widget Android",
+    "releaseDate": "2026-12-22",
+    "releaseNotes": [
+      "Bật hoặc tắt xáo bài ngay trên widget 4×1, 4×2 và 5×2.",
+      "Widget 4×2 hiển thị tối đa ba bài kế tiếp trong hàng đợi.",
+      "Widget 5×2 hiển thị lời đồng bộ bên dưới ảnh bìa, tên bài, nghệ sĩ và các nút điều khiển. Chọn kích thước trong mục Thêm widget GMusic."
+    ],
+    "apkFileName": "GMusic-v2.24.1.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.1/GMusic-v2.24.1.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "20.1 MB",
+    "isLatest": true
+  },
+  {
     "version": "2.24.0",
     "buildNumber": 40,
     "releaseTarget": "both",
@@ -24,7 +44,7 @@
       "sha256Installer": "078504e1c1a224c69937b4341f1b0f3a4082e1d8fb29831463512e10594f7e5b",
       "sha256": "078504e1c1a224c69937b4341f1b0f3a4082e1d8fb29831463512e10594f7e5b"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.23.12",
