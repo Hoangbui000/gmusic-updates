@@ -1,5 +1,32 @@
 [
   {
+    "version": "2.24.8",
+    "buildNumber": 48,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.24.8 — Cải thiện giao diện Cài đặt & độ tương phản",
+    "releaseDate": "2026-12-26",
+    "releaseNotes": [
+      "Xóa dòng Hybrid Rust Core + Jetpack Compose ở chân trang Cài đặt trên Android và Desktop.",
+      "Thêm thanh cuộn dọc cho màn hình Cài đặt và trang Kết nối thêm.",
+      "Cải thiện nền và độ tương phản chữ của thẻ Tài khoản GMusic ở đầu Cài đặt."
+    ],
+    "apkFileName": "GMusic-v2.24.8.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.8/GMusic-v2.24.8.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "20.2 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.24.8-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.8/GMusic-v2.24.8-Setup.exe",
+      "fileSizeInstaller": "116.0 MB",
+      "sha256Installer": "1d5eab66c35e4c094c8359dfe598fe8813d662ada685bafcf5c0caf4cff33102",
+      "sha256": "1d5eab66c35e4c094c8359dfe598fe8813d662ada685bafcf5c0caf4cff33102"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.24.7",
     "buildNumber": 47,
     "releaseTarget": "both",
@@ -26,7 +53,7 @@
       "sha256Installer": "1b87f024e7308554bc43708ef58d0817f0ab39258cfb2d0830cca0609ee19684",
       "sha256": "1b87f024e7308554bc43708ef58d0817f0ab39258cfb2d0830cca0609ee19684"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.24.6",
