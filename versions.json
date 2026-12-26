@@ -1,5 +1,34 @@
 [
   {
+    "version": "2.24.7",
+    "buildNumber": 47,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.24.7 — Tinh gọn Cài đặt, chuyển ngữ đầy đủ & Kết nối thêm",
+    "releaseDate": "2026-12-26",
+    "releaseNotes": [
+      "Ẩn ô liên hệ tùy chọn trong Báo lỗi / Góp ý (tự gửi về trang quản trị GMusic).",
+      "Đồng bộ chuyển ngữ toàn bộ công tắc và nội dung Cài đặt khi đổi ngôn ngữ, xóa công tắc trùng lặp.",
+      "Xóa mục Nhận diện ngân nga (ACRCloud) khỏi Cài đặt.",
+      "Chuyển Đồng bộ Scrobbling sang nút Kết nối thêm cạnh Spotify để mở trang Last.fm & ListenBrainz.",
+      "Thêm logo GMusic cho trang tải & cập nhật."
+    ],
+    "apkFileName": "GMusic-v2.24.7.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.7/GMusic-v2.24.7.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "20.2 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.24.7-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.7/GMusic-v2.24.7-Setup.exe",
+      "fileSizeInstaller": "115.9 MB",
+      "sha256Installer": "1b87f024e7308554bc43708ef58d0817f0ab39258cfb2d0830cca0609ee19684",
+      "sha256": "1b87f024e7308554bc43708ef58d0817f0ab39258cfb2d0830cca0609ee19684"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.24.6",
     "buildNumber": 46,
     "releaseTarget": "both",
@@ -24,7 +53,7 @@
       "sha256Installer": "9ababcb51fdfa6f1e017575c037fe8f91e8bb4f0cddd7890f09801fd8579fac7",
       "sha256": "9ababcb51fdfa6f1e017575c037fe8f91e8bb4f0cddd7890f09801fd8579fac7"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.24.5",
