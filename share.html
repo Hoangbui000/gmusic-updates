@@ -6,8 +6,10 @@
   <meta property="og:site_name" content="GMusic">
   <meta property="og:title" content="Nghe nhạc trên GMusic">
   <meta property="og:description" content="Mở liên kết trực tiếp trong GMusic hoặc phát trên YouTube Music nếu chưa cài ứng dụng.">
+  <meta property="og:image" content="gmusic-logo.png">
   <title>Mở bằng GMusic</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="gmusic-logo.png">
+  <link rel="stylesheet" href="styles.css?v=4">
   <style>
     .share-shell { max-width: 520px; margin: 48px auto; padding: 20px; }
     .share-card { background: rgba(24, 24, 30, 0.92); border: 1px solid rgba(255,255,255,0.1); border-radius: 20px; padding: 28px 24px; text-align: center; }
@@ -21,6 +23,9 @@
 <body>
   <div class="shell share-shell">
     <div class="share-card">
+      <div class="logo-dot" style="margin: 0 auto 12px;">
+        <img src="gmusic-logo.png" alt="GMusic" width="48" height="48">
+      </div>
       <div class="share-badge">GMusic Smart Link</div>
       <h1 id="share-heading" class="share-title">Đang mở trong GMusic...</h1>
       <p id="share-desc" class="share-sub">
