@@ -1,5 +1,34 @@
 [
   {
+    "version": "2.24.9",
+    "buildNumber": 49,
+    "releaseTarget": "both",
+    "type": "patch",
+    "typeName": "Patch Update",
+    "title": "GMusic 2.24.9 — Phụ đề tiếng Việt, dịch tự động và trình phát video",
+    "releaseDate": "2027-01-01",
+    "releaseNotes": [
+      "Gom cài đặt video vào nút bánh răng, thêm hẹn giờ ngủ, khóa điều khiển, giữ để phát 2× và xem trước khi tua trên video hỗ trợ.",
+      "Trên Android, khi bật phát dưới nền, GMusic chuyển sang chỉ nghe khi tắt màn hình hoặc đổi ứng dụng. Chế độ hình trong hình vẫn giữ video.",
+      "Xem phụ đề song ngữ, tìm và tua theo bản chép lời, xem trích đoạn tóm tắt hoặc nghe đọc phụ đề bằng giọng tổng hợp.",
+      "Với video YouTube tương thích không có phụ đề, tạo lời trên thiết bị bằng Whisper và Zipformer. Lần đầu cần tải khoảng 104 MB, thêm 77 MB nếu nhận ra tiếng Việt. Khi bật dịch, văn bản được gửi tới Google Dịch.",
+      "Giữ lời gốc và tự thử dịch lại khi dịch vụ tạm gián đoạn. Loại bỏ phông không dùng trong bộ cài Windows."
+    ],
+    "apkFileName": "GMusic-v2.24.9.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.9/GMusic-v2.24.9.apk",
+    "lanDownloadUrl": "",
+    "portalUrl": "https://hoangbui000.github.io/gmusic-updates/",
+    "fileSize": "54.0 MB",
+    "desktop": {
+      "installerFileName": "GMusic-v2.24.9-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.9/GMusic-v2.24.9-Setup.exe",
+      "fileSizeInstaller": "123.8 MB",
+      "sha256Installer": "8019cf7685130d76128b2d05552c42a15a0cd44a0d31ae60e643a1866fb43290",
+      "sha256": "8019cf7685130d76128b2d05552c42a15a0cd44a0d31ae60e643a1866fb43290"
+    },
+    "isLatest": true
+  },
+  {
     "version": "2.24.8",
     "buildNumber": 48,
     "releaseTarget": "both",
@@ -24,7 +53,7 @@
       "sha256Installer": "1d5eab66c35e4c094c8359dfe598fe8813d662ada685bafcf5c0caf4cff33102",
       "sha256": "1d5eab66c35e4c094c8359dfe598fe8813d662ada685bafcf5c0caf4cff33102"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.24.7",
