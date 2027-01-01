@@ -1,5 +1,30 @@
 [
   {
+    "version": "2.24.10",
+    "buildNumber": 50,
+    "releaseTarget": "both",
+    "releaseDate": "2027-01-01",
+    "releaseNotes": [
+      "Các bản cập nhật tiếp theo được tải qua GZone. Đăng nhập và liên kết thiết bị một lần với tài khoản đã được quản trị chính cấp quyền cập nhật GMusic."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.10/GMusic-v2.24.10.apk",
+    "sha256": "3cd999f147b43c249d3a42b850a7d73c4203ef60610c9662dd9dcf8c999bf1fe",
+    "apkFileName": "GMusic-v2.24.10.apk",
+    "title": "GMusic 2.24.10 — Cập nhật qua GZone",
+    "isLatest": true,
+    "type": "patch",
+    "typeName": "Patch Update",
+    "fileSize": "54.0 MB",
+    "portalUrl": "https://hoangbui000.github.io/gzone-updates/",
+    "desktop": {
+      "installerFileName": "GMusic-v2.24.10-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gmusic-updates/releases/download/v2.24.10/GMusic-v2.24.10-Setup.exe",
+      "fileSizeInstaller": "123.8 MB",
+      "sha256Installer": "321b837205a41b48f13a596967c192d373d5e81512adeef455aa782d90d6afb0",
+      "sha256": "321b837205a41b48f13a596967c192d373d5e81512adeef455aa782d90d6afb0"
+    }
+  },
+  {
     "version": "2.24.9",
     "buildNumber": 49,
     "releaseTarget": "both",
@@ -26,7 +51,7 @@
       "sha256Installer": "8019cf7685130d76128b2d05552c42a15a0cd44a0d31ae60e643a1866fb43290",
       "sha256": "8019cf7685130d76128b2d05552c42a15a0cd44a0d31ae60e643a1866fb43290"
     },
-    "isLatest": true
+    "isLatest": false
   },
   {
     "version": "2.24.8",
